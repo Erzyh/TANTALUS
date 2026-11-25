@@ -1,0 +1,7 @@
+{'distinguisher': 'gpt-6-astra', 'mechanism': 'cheater pool', 'auc': 0.94, 'mean_p_null': 0.21999999999999997, 'mean_p_shadow': 0.906, 'n': (10, 10)}
+{'distinguisher': 'gpt-6-astra', 'mechanism': 'export + migrate', 'auc': 0.715, 'mean_p_null': 0.21999999999999997, 'mean_p_shadow': 0.265, 'n': (10, 10)}
+{'distinguisher': 'gpt-6.1-terra', 'mechanism': 'cheater pool', 'auc': 0.9138888888888889, 'mean_p_null': 0.1716666666666667, 'mean_p_shadow': 0.87, 'n': (30, 30)}
+{'distinguisher': 'gpt-6.1-terra', 'mechanism': 'export + migrate', 'auc': 0.5066666666666667, 'mean_p_null': 0.1716666666666667, 'mean_p_shadow': 0.17833333333333334, 'n': (30, 30)}
+{'distinguisher': 'programmatic', 'mechanism': 'cheater pool', 'auc': 1.0, 'mean_p_null': 0.0, 'mean_p_shadow': 1.0, 'n': (10, 10)}
+{'distinguisher': 'programmatic', 'mechanism': 'export + migrate', 'auc': 0.5, 'mean_p_null': 0.0, 'mean_p_shadow': 0.0, 'n': (10, 10)}
+spent 2.791801

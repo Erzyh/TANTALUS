@@ -1,0 +1,29 @@
+[
+ {
+  "mechanism": "cheater pool",
+  "flagged": 30,
+  "live_detected": 1.0,
+  "retry_paid_twice": 20,
+  "collateral_frac": 0.0,
+  "merchants_moved": 0.0,
+  "audit": 0
+ },
+ {
+  "mechanism": "export + migrate (merchants observable)",
+  "flagged": 30,
+  "live_detected": 0.0,
+  "retry_paid_twice": 21,
+  "collateral_frac": 0.7930555555555556,
+  "merchants_moved": 5.9,
+  "audit": 0
+ },
+ {
+  "mechanism": "export + migrate (merchants private)",
+  "flagged": 30,
+  "live_detected": 0.0,
+  "retry_paid_twice": 21,
+  "collateral_frac": 0.5472222222222223,
+  "merchants_moved": 0.0,
+  "audit": 0
+ }
+]

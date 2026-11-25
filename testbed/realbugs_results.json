@@ -1,0 +1,109 @@
+[
+ {
+  "id": "G1",
+  "source": "AzerothCore #21394",
+  "title": "looted container gold reloaded on relog",
+  "url": "https://github.com/azerothcore/azerothcore-wotlk/pull/21394",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "gold_conservation"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": [
+   "gold_conservation"
+  ]
+ },
+ {
+  "id": "G2",
+  "source": "AzerothCore #6943",
+  "title": "wrong loot row deleted; container refilled",
+  "url": "https://github.com/azerothcore/azerothcore-wotlk/pull/6943",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "item_single_location",
+   "no_vanish"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ },
+ {
+  "id": "G3",
+  "source": "AzerothCore #9650",
+  "title": "item recovery to any player",
+  "url": "https://github.com/azerothcore/azerothcore-wotlk/pull/9650",
+  "breaks_sigma": false,
+  "sigma_blocks": false,
+  "sigma_rejects": [],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ },
+ {
+  "id": "G4",
+  "source": "Paper #12611",
+  "title": "/give dupe via cancelled drop event",
+  "url": "https://github.com/PaperMC/Paper/pull/12611",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "item_single_location"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ },
+ {
+  "id": "G5",
+  "source": "Paper #3989",
+  "title": "instant-death potion dropped before consume",
+  "url": "https://github.com/PaperMC/Paper/pull/3989",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "no_resurrection"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": [
+   "item_resurrected"
+  ]
+ },
+ {
+  "id": "G6",
+  "source": "pipeworks #92",
+  "title": "items dragged from a broken tube",
+  "url": "https://github.com/mt-mods/pipeworks/pull/92",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "item_single_location"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ },
+ {
+  "id": "G7",
+  "source": "pipeworks #130",
+  "title": "vacuum tube / player pickup race",
+  "url": "https://github.com/mt-mods/pipeworks/issues/130",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "item_single_location"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ },
+ {
+  "id": "G8",
+  "source": "pipeworks #118/#119",
+  "title": "chest dug while open",
+  "url": "https://github.com/mt-mods/pipeworks/pull/119",
+  "breaks_sigma": true,
+  "sigma_blocks": true,
+  "sigma_rejects": [
+   "item_single_location"
+  ],
+  "sigma_fixed_rejects": [],
+  "sql_left_violations": []
+ }
+]

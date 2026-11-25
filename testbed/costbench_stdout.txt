@@ -1,0 +1,17 @@
+gate {'chars': 1000, 'mode': 'incremental', 'checks': 200, 'rejects': 0, 'us_per_check': 7.52}
+gate {'chars': 1000, 'mode': 'full', 'checks': 200, 'rejects': 0, 'us_per_check': 9723.65}
+gate {'chars': 10000, 'mode': 'incremental', 'checks': 200, 'rejects': 0, 'us_per_check': 7.29}
+gate {'chars': 10000, 'mode': 'full', 'checks': 200, 'rejects': 0, 'us_per_check': 108110.19}
+gate {'chars': 100000, 'mode': 'incremental', 'checks': 200, 'rejects': 0, 'us_per_check': 7.14}
+fork {'chars': 1000, 'fork_ms': 120.76, 'fork_mb': 1.32}
+fork {'chars': 10000, 'fork_ms': 1156.39, 'fork_mb': 12.09}
+fork {'chars': 100000, 'fork_ms': 12639.33, 'fork_mb': 119.53}
+router {'honest': 12, 'mechanism': 'no containment (null)', 'us_per_request': 25.54, 'commit_conflicts': 0, 'cow_accounts': 0, 'cow_frac': 0.0, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 12, 'mechanism': 'isolation (singleton, mirrored)', 'us_per_request': 44.28, 'commit_conflicts': 0, 'cow_accounts': 2.2, 'cow_frac': 0.14, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 12, 'mechanism': 'ours: export + migrate', 'us_per_request': 44.06, 'commit_conflicts': 2.6, 'cow_accounts': 10, 'cow_frac': 0.62, 'migrated_honest': 9.8, 'merge_replayed': 40.2}
+router {'honest': 48, 'mechanism': 'no containment (null)', 'us_per_request': 27.96, 'commit_conflicts': 0, 'cow_accounts': 0, 'cow_frac': 0.0, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 48, 'mechanism': 'isolation (singleton, mirrored)', 'us_per_request': 55.81, 'commit_conflicts': 0, 'cow_accounts': 1, 'cow_frac': 0.02, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 48, 'mechanism': 'ours: export + migrate', 'us_per_request': 56.77, 'commit_conflicts': 4, 'cow_accounts': 17.4, 'cow_frac': 0.33, 'migrated_honest': 25, 'merge_replayed': 55.4}
+router {'honest': 192, 'mechanism': 'no containment (null)', 'us_per_request': 41.88, 'commit_conflicts': 0, 'cow_accounts': 0, 'cow_frac': 0.0, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 192, 'mechanism': 'isolation (singleton, mirrored)', 'us_per_request': 122.68, 'commit_conflicts': 0, 'cow_accounts': 1.6, 'cow_frac': 0.01, 'migrated_honest': 0, 'merge_replayed': None}
+router {'honest': 192, 'mechanism': 'ours: export + migrate', 'us_per_request': 132.53, 'commit_conflicts': 16, 'cow_accounts': 72.6, 'cow_frac': 0.37, 'migrated_honest': 105.4, 'merge_replayed': 242.4}

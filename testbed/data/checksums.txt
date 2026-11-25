@@ -1,0 +1,2 @@
+64887fa5548cea21d57a5d6e7d4acba28673ccf9017f8db30156d9dad5a1e100 *data/tgb/tgbl-coin-v2.zip
+6c987a72ea99a6787ef6c91d7fbb27f4790c7ccce69ca4fe53ad99e161eddd3f *data/hop/groups.json

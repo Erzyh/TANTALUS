@@ -1,0 +1,27 @@
+{
+ "sequential": {
+  "sequences": 3187590,
+  "counterexample": null,
+  "seconds": 4293.1
+ },
+ "interleaved": {
+  "sequences": 3187548,
+  "counterexample": null,
+  "seconds": 2331.8
+ },
+ "interleaved_flawed": {
+  "sequences": 75852,
+  "counterexample": null,
+  "seconds": 46.6
+ },
+ "triples_flawed": {
+  "sequences": 74088,
+  "counterexample": null,
+  "seconds": 40.2
+ },
+ "without_validation": {
+  "sequences": 1161,
+  "counterexample": "[('||', ('a', 'trade', 'b'), ('a', 'trade', 'x'))]",
+  "seconds": 0.5
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "part": "mcfull",
+ "rows": [
+  {
+   "check": "interleaved_prefix2",
+   "cases": 3187548,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "check": "sequential_depth4",
+   "cases": 3187590,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  }
+ ],
+ "totals": {
+  "shadow_steps": 7373490,
+  "transitions_logged": 18180098,
+  "invariant_checks": 36267200,
+  "requests": 18412614,
+  "id_renaming_checks": 10806608,
+  "executions_in_S_checked": 10806608,
+  "real_steps": 10481096,
+  "outcomes_checked": 10806608,
+  "read_checks": 10802200
+ },
+ "seconds": 8730,
+ "verified_checker": {
+  "transitions": 18180098,
+  "accepted": 18180098,
+  "rejected": 0,
+  "malformed": 0,
+  "reroute": 4408,
+  "real": 10802200,
+  "shadow": 7373490,
+  "first_rejected": "[]"
+ }
+}

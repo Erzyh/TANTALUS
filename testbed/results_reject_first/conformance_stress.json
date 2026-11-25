@@ -1,0 +1,134 @@
+{
+ "part": "stress",
+ "rows": [
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [
+    "sell_race",
+    "auction_race"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [
+    "sell_race",
+    "auction_race"
+   ],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "auction_race"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "trade_toctou"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "mail_nonatomic"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 400,
+   "flaws": [],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 400,
+   "flaws": [],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 200,
+   "flaws": [
+    "auction_race"
+   ],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  }
+ ],
+ "totals": {
+  "id_renaming_checks": 76263,
+  "executions_in_S_checked": 76263,
+  "real_steps": 70402,
+  "invariant_checks": 267927,
+  "transitions_logged": 136101,
+  "outcomes_checked": 76263,
+  "requests": 138169,
+  "read_checks": 75260,
+  "shadow_steps": 59356,
+  "repairs_checked": 4543,
+  "repaired_states_audited": 4543
+ },
+ "seconds": 201,
+ "verified_checker": {
+  "transitions": 136101,
+  "accepted": 136101,
+  "rejected": 0,
+  "malformed": 0,
+  "move": 482,
+  "reroute": 1003,
+  "shadow": 59356,
+  "real": 75260,
+  "first_rejected": "[]"
+ }
+}

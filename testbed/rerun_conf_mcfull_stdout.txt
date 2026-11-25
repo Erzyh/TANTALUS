@@ -1,0 +1,4 @@
+{'check': 'interleaved_prefix2', 'cases': 3187548, 'counterexample': None, 'conformance_failures': 0, 'first': None} {'both_steps': 8791848, 'transitions_logged': 8791848, 'invariant_checks': 18021096, 'requests': 9229248, 'outcomes_checked': 6152832, 'read_checks': 6152832}
+{'check': 'sequential_depth4', 'cases': 3187590, 'counterexample': None, 'conformance_failures': 0, 'first': None} {'both_steps': 9067146, 'transitions_logged': 9067146, 'invariant_checks': 18250512, 'requests': 9183366, 'outcomes_checked': 6122244, 'read_checks': 6122244}
+verified checker {'transitions': 17858994, 'accepted': 17858994, 'rejected': 0, 'malformed': 0, 'both': 17858994, 'first_rejected': '[]'}
+totals {'both_steps': 17858994, 'transitions_logged': 17858994, 'invariant_checks': 36271608, 'requests': 18412614, 'outcomes_checked': 12275076, 'read_checks': 12275076} seconds 7532

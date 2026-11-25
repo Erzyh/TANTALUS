@@ -1,0 +1,5 @@
+sequential {'sequences': 75894, 'counterexample': None, 'seconds': 74.8}
+interleaved {'sequences': 75852, 'counterexample': None, 'seconds': 48.7}
+interleaved_flawed {'sequences': 75852, 'counterexample': None, 'seconds': 47.8}
+triples_flawed {'sequences': 74088, 'counterexample': None, 'seconds': 40.1}
+without_validation {'sequences': 1161, 'counterexample': "[('||', ('a', 'trade', 'b'), ('a', 'trade', 'x'))]", 'seconds': 0.5}

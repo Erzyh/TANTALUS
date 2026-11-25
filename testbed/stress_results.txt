@@ -1,0 +1,20 @@
+== stress (6 accounts) 300
+seeds=300 flaws=[] midflag=False failing_seeds=0 totals={'commit_conflicts': 531, 'taint_joins': 1352, 'mirrored': 5324, 'fork_window_conflicts': 0}
+== stress (6 accounts) 300 --midflag
+seeds=300 flaws=[] midflag=True failing_seeds=0 totals={'commit_conflicts': 354, 'taint_joins': 803, 'mirrored': 3275, 'fork_window_conflicts': 0}
+== stress (6 accounts) 300 sell_race auction_race
+seeds=300 flaws=['sell_race', 'auction_race'] midflag=False failing_seeds=0 totals={'commit_conflicts': 536, 'taint_joins': 1352, 'mirrored': 5261, 'fork_window_conflicts': 0}
+== stress (6 accounts) 300 sell_race auction_race --midflag
+seeds=300 flaws=['sell_race', 'auction_race'] midflag=True failing_seeds=0 totals={'commit_conflicts': 350, 'taint_joins': 857, 'mirrored': 3501, 'fork_window_conflicts': 0}
+== stress (6 accounts) 200 auction_race
+seeds=200 flaws=['auction_race'] midflag=False failing_seeds=0 totals={'commit_conflicts': 366, 'taint_joins': 892, 'mirrored': 3574, 'fork_window_conflicts': 0}
+== stress (6 accounts) 200 trade_toctou
+seeds=200 flaws=['trade_toctou'] midflag=False failing_seeds=0 totals={'commit_conflicts': 356, 'taint_joins': 890, 'mirrored': 3632, 'fork_window_conflicts': 0}
+== stress (6 accounts) 200 mail_nonatomic
+seeds=200 flaws=['mail_nonatomic'] midflag=False failing_seeds=0 totals={'commit_conflicts': 126, 'taint_joins': 410, 'mirrored': 1167, 'fork_window_conflicts': 0}
+== stress_big (11 accounts) 400
+seeds=400 flaws=[] midflag=False failing_seeds=0 totals={'commit_conflicts': 873, 'taint_joins': 2214, 'mirrored': 21795, 'fork_window_conflicts': 0}
+== stress_big (11 accounts) 400 --midflag
+seeds=400 flaws=[] midflag=True failing_seeds=0 totals={'commit_conflicts': 568, 'taint_joins': 1237, 'mirrored': 15300, 'fork_window_conflicts': 0}
+== stress_big (11 accounts) 200 auction_race --midflag
+seeds=200 flaws=['auction_race'] midflag=True failing_seeds=0 totals={'commit_conflicts': 315, 'taint_joins': 671, 'mirrored': 7573, 'fork_window_conflicts': 0}

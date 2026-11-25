@@ -1,0 +1,37 @@
+{
+ "rings": 907,
+ "members": 20616,
+ "ring_size_median": 7.0,
+ "ring_size_p90": 25.399999999999977,
+ "intra_share_median": 0.5433155080213904,
+ "intra_share_p25": 0.2869993742177722,
+ "intra_share_p75": 0.7670478823677265,
+ "frac_rings_below_0.5": 0.4564498346196251,
+ "policies": {
+  "1-hop": {
+   "recall_mean": 0.5007236182115377,
+   "full_recall": 0.13671444321940462,
+   "collateral_median": 3.0,
+   "collateral_p90": 17.0
+  },
+  "2-hop": {
+   "recall_mean": 0.8180098280213991,
+   "full_recall": 0.5667034178610805,
+   "collateral_median": 26.0,
+   "collateral_p90": 719.1999999999999
+  },
+  "component w>=2": {
+   "recall_mean": 0.8980238818202377,
+   "full_recall": 0.7320837927232635,
+   "collateral_median": 42.0,
+   "collateral_p90": 200004.4
+  },
+  "component w>=5": {
+   "recall_mean": 0.5858264102916805,
+   "full_recall": 0.3131201764057332,
+   "collateral_median": 2.0,
+   "collateral_p90": 49.799999999999955
+  }
+ },
+ "graph_accounts": 1060195
+}

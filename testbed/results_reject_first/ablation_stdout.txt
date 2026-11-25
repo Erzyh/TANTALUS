@@ -1,0 +1,22 @@
+ 12 full mechanism                                live=0.00 any=0.00 coll=0.69 fake=1.00 audit=0
+ 12 - view export                                 live=1.00 any=1.00 coll=0.69 fake=1.00 audit=0
+ 12 - migration                                   live=0.57 any=0.60 coll=0.00 fake=1.00 audit=0
+ 12 - commit-time recheck                         live=0.07 any=0.13 coll=0.67 fake=1.00 audit=0
+ 12 - deceptive repair                            live=0.00 any=0.00 coll=0.70 fake=0.00 audit=0
+ 12 migration bounded, h=1                        live=0.30 any=0.57 coll=0.33 fake=1.00 audit=0
+ 12 migration bounded, h=2                        live=0.20 any=0.27 coll=0.57 fake=1.00 audit=0
+ 12 global-price service, aggregate replay        live=0.00 any=0.00 coll=0.68 fake=1.00 audit=0
+ 12 global-price service, - aggregate replay      live=0.07 any=0.47 coll=0.71 fake=1.00 audit=0
+ 48 full mechanism                                live=0.00 any=0.00 coll=0.54 fake=1.00 audit=0
+ 48 - view export                                 live=1.00 any=1.00 coll=0.54 fake=1.00 audit=0
+ 48 - migration                                   live=0.60 any=0.60 coll=0.00 fake=1.00 audit=0
+ 48 - commit-time recheck                         live=0.07 any=0.13 coll=0.51 fake=1.00 audit=0
+ 48 - deceptive repair                            live=0.00 any=0.00 coll=0.54 fake=0.00 audit=0
+ 48 migration bounded, h=1                        live=0.30 any=0.47 coll=0.13 fake=1.00 audit=0
+ 48 migration bounded, h=2                        live=0.23 any=0.60 coll=0.31 fake=1.00 audit=0
+ 48 global-price service, aggregate replay        live=0.00 any=0.00 coll=0.55 fake=1.00 audit=0
+ 48 global-price service, - aggregate replay      live=0.10 any=0.93 coll=0.61 fake=1.00 audit=0
+ 24 payments: full (merchants private)            live=0.00 any=0.00 coll=0.72 fake=0.70 audit=0
+ 24 payments: - private-key exemption             live=0.00 any=0.00 coll=1.24 fake=0.67 audit=0
+ 24 payments: public AMM pool                     live=0.00 any=0.00 coll=0.91 fake=0.73 audit=0
+ 24 payments: hidden outcome-sensitive pool       live=0.87 any=0.90 coll=0.67 fake=0.73 audit=0

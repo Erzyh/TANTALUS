@@ -1,0 +1,48 @@
+{
+ "part": "incidents",
+ "rows": [
+  {
+   "honest": 12,
+   "runs": 30,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "honest": 48,
+   "runs": 30,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "honest": 192,
+   "runs": 10,
+   "conformance_failures": 0,
+   "first": null
+  }
+ ],
+ "totals": {
+  "id_renaming_checks": 20577,
+  "executions_in_S_checked": 20577,
+  "real_steps": 19090,
+  "invariant_checks": 47442,
+  "transitions_logged": 24330,
+  "outcomes_checked": 20577,
+  "requests": 24599,
+  "read_checks": 20506,
+  "shadow_steps": 3753,
+  "commits_in_R_outside_the_model": 70,
+  "repairs_checked": 70,
+  "repaired_states_audited": 70
+ },
+ "seconds": 486,
+ "verified_checker": {
+  "transitions": 24330,
+  "accepted": 24330,
+  "rejected": 0,
+  "malformed": 0,
+  "reroute": 71,
+  "shadow": 3753,
+  "real": 20506,
+  "first_rejected": "[]"
+ }
+}

@@ -1,0 +1,928 @@
+{
+  "seeds": 200,
+  "scenarios": [
+    {
+      "id": "E1",
+      "flaw": "trade_toctou",
+      "title": "Trade TOCTOU dupe",
+      "cwe": "CWE-367",
+      "scripted_vulnerable": [
+        "item_duplicated"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "item_single_location"
+      ],
+      "fuzz_vulnerable": 99,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 99,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E2",
+      "flaw": "sell_race",
+      "title": "Concurrent vendor-sell double spend",
+      "cwe": "CWE-362",
+      "scripted_vulnerable": [
+        "item_sunk_twice"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "sink_once"
+      ],
+      "fuzz_vulnerable": 101,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 101,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E3",
+      "flaw": "mail_nonatomic",
+      "title": "Mail-and-disconnect dupe",
+      "cwe": "CWE-662",
+      "scripted_vulnerable": [
+        "item_duplicated"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "item_single_location"
+      ],
+      "fuzz_vulnerable": 43,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 146,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E4",
+      "flaw": "transfer_nonatomic",
+      "title": "Shard-transfer clone",
+      "cwe": "CWE-662",
+      "scripted_vulnerable": [
+        "character_duplicated",
+        "gold_conservation",
+        "item_duplicated"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "char_single_shard",
+        "gold_conservation",
+        "item_single_location"
+      ],
+      "fuzz_vulnerable": 43,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 146,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E5",
+      "flaw": "auction_race",
+      "title": "Auction buyout/cancel race",
+      "cwe": "CWE-362",
+      "scripted_vulnerable": [
+        "item_duplicated"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "item_single_location"
+      ],
+      "fuzz_vulnerable": 101,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 101,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E6",
+      "flaw": "neg_amount",
+      "title": "Negative-gold trade",
+      "cwe": "CWE-1284",
+      "scripted_vulnerable": [
+        "gold_conservation"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "gold_conservation"
+      ],
+      "fuzz_vulnerable": 200,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 200,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E7",
+      "flaw": "unchecked_add",
+      "title": "Gold overflow wrap",
+      "cwe": "CWE-190",
+      "scripted_vulnerable": [
+        "balance_out_of_range",
+        "gold_conservation"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "balance_range",
+        "gold_conservation"
+      ],
+      "fuzz_vulnerable": 200,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 200,
+      "fuzz_patched_gated_rejects": 0
+    },
+    {
+      "id": "E8",
+      "flaw": "partial_rollback",
+      "title": "Rollback dupe",
+      "cwe": "CWE-662",
+      "scripted_vulnerable": [
+        "item_duplicated"
+      ],
+      "scripted_patched": [],
+      "scripted_gated": [],
+      "scripted_gate_rejects": [
+        "item_single_location"
+      ],
+      "fuzz_vulnerable": 102,
+      "fuzz_patched": 0,
+      "fuzz_gated_flagged": 0,
+      "fuzz_gated_runs_with_reject": 102,
+      "fuzz_patched_gated_rejects": 0
+    }
+  ],
+  "workload": [
+    {
+      "config": "patched",
+      "flagged": 0,
+      "failed_requests": 0,
+      "gated_flagged": 0,
+      "gated_failed_requests": 0,
+      "gate_rejects": 0,
+      "requests": 6000
+    },
+    {
+      "config": "trade_toctou",
+      "flagged": 0,
+      "failed_requests": 55,
+      "gated_flagged": 0,
+      "gated_failed_requests": 55,
+      "gate_rejects": 0,
+      "requests": 6000
+    },
+    {
+      "config": "sell_race",
+      "flagged": 0,
+      "failed_requests": 0,
+      "gated_flagged": 0,
+      "gated_failed_requests": 0,
+      "gate_rejects": 0,
+      "requests": 6000
+    },
+    {
+      "config": "mail_nonatomic",
+      "flagged": 26,
+      "failed_requests": 32,
+      "gated_flagged": 0,
+      "gated_failed_requests": 628,
+      "gate_rejects": 628,
+      "requests": 6000
+    },
+    {
+      "config": "transfer_nonatomic",
+      "flagged": 18,
+      "failed_requests": 0,
+      "gated_flagged": 0,
+      "gated_failed_requests": 197,
+      "gate_rejects": 197,
+      "requests": 6000
+    },
+    {
+      "config": "auction_race",
+      "flagged": 33,
+      "failed_requests": 11,
+      "gated_flagged": 0,
+      "gated_failed_requests": 71,
+      "gate_rejects": 62,
+      "requests": 6000
+    },
+    {
+      "config": "neg_amount",
+      "flagged": 44,
+      "failed_requests": 0,
+      "gated_flagged": 0,
+      "gated_failed_requests": 165,
+      "gate_rejects": 165,
+      "requests": 6000
+    },
+    {
+      "config": "unchecked_add",
+      "flagged": 0,
+      "failed_requests": 0,
+      "gated_flagged": 0,
+      "gated_failed_requests": 0,
+      "gate_rejects": 0,
+      "requests": 6000
+    },
+    {
+      "config": "all_flaws",
+      "flagged": 46,
+      "failed_requests": 16,
+      "gated_flagged": 0,
+      "gated_failed_requests": 942,
+      "gate_rejects": 942,
+      "requests": 6000
+    }
+  ],
+  "bench": [
+    {
+      "chars": 100,
+      "mode": "incremental",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 7.3675
+    },
+    {
+      "chars": 100,
+      "mode": "full",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 819.645
+    },
+    {
+      "chars": 1000,
+      "mode": "incremental",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 5.961
+    },
+    {
+      "chars": 1000,
+      "mode": "full",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 8796.937
+    },
+    {
+      "chars": 10000,
+      "mode": "incremental",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 6.7495
+    },
+    {
+      "chars": 10000,
+      "mode": "full",
+      "checks": 200,
+      "rejects": 0,
+      "us_per_check": 97398.95
+    }
+  ],
+  "shadow": [
+    {
+      "policy": "singleton",
+      "flagged": 100,
+      "detected": 100,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "divergences": 6.41,
+      "mirrored": 68.49,
+      "boundary_refusals": 1.08,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [
+        "board",
+        "mail",
+        "profile"
+      ],
+      "runs": 100
+    },
+    {
+      "policy": "interaction>=8",
+      "flagged": 100,
+      "detected": 100,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "divergences": 6.41,
+      "mirrored": 68.49,
+      "boundary_refusals": 1.08,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [
+        "board",
+        "mail",
+        "profile"
+      ],
+      "runs": 100
+    },
+    {
+      "policy": "interaction>=5",
+      "flagged": 100,
+      "detected": 100,
+      "ring_recall": 0.3075,
+      "collateral": 0.0,
+      "divergences": 6.29,
+      "mirrored": 67.35,
+      "boundary_refusals": 1.03,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [
+        "board",
+        "mail",
+        "profile"
+      ],
+      "runs": 100
+    },
+    {
+      "policy": "interaction>=3",
+      "flagged": 100,
+      "detected": 70,
+      "ring_recall": 0.6075,
+      "collateral": 0.51,
+      "divergences": 5.83,
+      "mirrored": 59.43,
+      "boundary_refusals": 1.18,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [
+        "board",
+        "mail",
+        "profile"
+      ],
+      "runs": 100
+    },
+    {
+      "policy": "interaction>=2",
+      "flagged": 100,
+      "detected": 13,
+      "ring_recall": 0.935,
+      "collateral": 8.56,
+      "divergences": 2.49,
+      "mirrored": 20.99,
+      "boundary_refusals": 1.16,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [
+        "board",
+        "mail",
+        "profile"
+      ],
+      "runs": 100
+    },
+    {
+      "policy": "interaction>=1",
+      "flagged": 100,
+      "detected": 0,
+      "ring_recall": 1.0,
+      "collateral": 12.0,
+      "divergences": 0.0,
+      "mirrored": 1.0,
+      "boundary_refusals": 0.0,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [],
+      "runs": 100
+    },
+    {
+      "policy": "oracle (true ring)",
+      "flagged": 100,
+      "detected": 0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "divergences": 5.09,
+      "mirrored": 49.87,
+      "boundary_refusals": 1.44,
+      "false_flags": 0,
+      "audit_violations": 0,
+      "channels": [],
+      "runs": 100
+    }
+  ],
+  "deception": [
+    {
+      "id": "E1",
+      "flaw": "trade_toctou",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": true,
+      "fired": 99,
+      "strict_matches": 0,
+      "deceive_matches": 99,
+      "all_runs_deceive_matches": 200,
+      "audit_violations": 0,
+      "honeytokens": 99,
+      "refused": 0
+    },
+    {
+      "id": "E2",
+      "flaw": "sell_race",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": true,
+      "fired": 101,
+      "strict_matches": 0,
+      "deceive_matches": 101,
+      "all_runs_deceive_matches": 200,
+      "audit_violations": 0,
+      "honeytokens": 101,
+      "refused": 0
+    },
+    {
+      "id": "E3",
+      "flaw": "mail_nonatomic",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": true,
+      "fired": 43,
+      "strict_matches": 0,
+      "deceive_matches": 43,
+      "all_runs_deceive_matches": 200,
+      "audit_violations": 0,
+      "honeytokens": 249,
+      "refused": 0
+    },
+    {
+      "id": "E4",
+      "flaw": "transfer_nonatomic",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": false,
+      "fired": 43,
+      "strict_matches": 0,
+      "deceive_matches": 0,
+      "all_runs_deceive_matches": 54,
+      "audit_violations": 0,
+      "honeytokens": 0,
+      "refused": 146
+    },
+    {
+      "id": "E5",
+      "flaw": "auction_race",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": true,
+      "fired": 101,
+      "strict_matches": 0,
+      "deceive_matches": 101,
+      "all_runs_deceive_matches": 200,
+      "audit_violations": 0,
+      "honeytokens": 101,
+      "refused": 0
+    },
+    {
+      "id": "E6",
+      "flaw": "neg_amount",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": true,
+      "fired": 200,
+      "strict_matches": 0,
+      "deceive_matches": 200,
+      "all_runs_deceive_matches": 200,
+      "audit_violations": 0,
+      "honeytokens": 200,
+      "refused": 0
+    },
+    {
+      "id": "E7",
+      "flaw": "unchecked_add",
+      "scripted_strict_matches": false,
+      "scripted_deceive_matches": false,
+      "fired": 200,
+      "strict_matches": 0,
+      "deceive_matches": 0,
+      "all_runs_deceive_matches": 0,
+      "audit_violations": 0,
+      "honeytokens": 0,
+      "refused": 200
+    }
+  ],
+  "closure": [
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "interaction>=5",
+      "detected": 0.9,
+      "ring_recall": 0.5083333333333333,
+      "collateral": 0.06666666666666667,
+      "collateral_frac": 0.005555555555555556
+    },
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "interaction>=3",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 6.566666666666666,
+      "collateral_frac": 0.5472222222222222
+    },
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "affinity>=0.15",
+      "detected": 0.36666666666666664,
+      "ring_recall": 0.825,
+      "collateral": 1.4666666666666666,
+      "collateral_frac": 0.12222222222222222
+    },
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "affinity>=0.25",
+      "detected": 0.9666666666666667,
+      "ring_recall": 0.375,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.8,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "interaction>=5",
+      "detected": 0.9333333333333333,
+      "ring_recall": 0.39166666666666666,
+      "collateral": 0.03333333333333333,
+      "collateral_frac": 0.002777777777777778
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "interaction>=3",
+      "detected": 0.3,
+      "ring_recall": 0.825,
+      "collateral": 6.233333333333333,
+      "collateral_frac": 0.5194444444444445
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "affinity>=0.15",
+      "detected": 0.7666666666666667,
+      "ring_recall": 0.5916666666666667,
+      "collateral": 2.1666666666666665,
+      "collateral_frac": 0.18055555555555555
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "affinity>=0.25",
+      "detected": 1.0,
+      "ring_recall": 0.3,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.5,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "interaction>=5",
+      "detected": 1.0,
+      "ring_recall": 0.2833333333333333,
+      "collateral": 0.03333333333333333,
+      "collateral_frac": 0.002777777777777778
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "interaction>=3",
+      "detected": 0.43333333333333335,
+      "ring_recall": 0.7666666666666667,
+      "collateral": 6.766666666666667,
+      "collateral_frac": 0.5638888888888889
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "affinity>=0.15",
+      "detected": 0.9666666666666667,
+      "ring_recall": 0.44166666666666665,
+      "collateral": 1.2333333333333334,
+      "collateral_frac": 0.10277777777777779
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "affinity>=0.25",
+      "detected": 1.0,
+      "ring_recall": 0.275,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 12,
+      "bias": 0.3,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "interaction>=5",
+      "detected": 0.8333333333333334,
+      "ring_recall": 0.55,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "interaction>=3",
+      "detected": 0.16666666666666666,
+      "ring_recall": 0.9166666666666666,
+      "collateral": 1.6666666666666667,
+      "collateral_frac": 0.034722222222222224
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "affinity>=0.15",
+      "detected": 0.6666666666666666,
+      "ring_recall": 0.6666666666666666,
+      "collateral": 0.06666666666666667,
+      "collateral_frac": 0.001388888888888889
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "affinity>=0.25",
+      "detected": 1.0,
+      "ring_recall": 0.2916666666666667,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.8,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "interaction>=5",
+      "detected": 1.0,
+      "ring_recall": 0.325,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "interaction>=3",
+      "detected": 0.5,
+      "ring_recall": 0.7666666666666667,
+      "collateral": 1.1333333333333333,
+      "collateral_frac": 0.02361111111111111
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "affinity>=0.15",
+      "detected": 0.9333333333333333,
+      "ring_recall": 0.45,
+      "collateral": 0.06666666666666667,
+      "collateral_frac": 0.001388888888888889
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "affinity>=0.25",
+      "detected": 1.0,
+      "ring_recall": 0.26666666666666666,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.5,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "singleton (cheater pool)",
+      "detected": 1.0,
+      "ring_recall": 0.25,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "interaction>=5",
+      "detected": 1.0,
+      "ring_recall": 0.26666666666666666,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "interaction>=3",
+      "detected": 0.9666666666666667,
+      "ring_recall": 0.38333333333333336,
+      "collateral": 0.36666666666666664,
+      "collateral_frac": 0.007638888888888889
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "affinity>=0.15",
+      "detected": 1.0,
+      "ring_recall": 0.2916666666666667,
+      "collateral": 0.1,
+      "collateral_frac": 0.0020833333333333333
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "affinity>=0.25",
+      "detected": 1.0,
+      "ring_recall": 0.25833333333333336,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    },
+    {
+      "honest": 48,
+      "bias": 0.3,
+      "policy": "oracle (true ring)",
+      "detected": 0.0,
+      "ring_recall": 1.0,
+      "collateral": 0.0,
+      "collateral_frac": 0.0
+    }
+  ],
+  "sql_baseline": [
+    {
+      "id": "E1",
+      "flaw": "trade_toctou",
+      "sql_flagged": 99
+    },
+    {
+      "id": "E2",
+      "flaw": "sell_race",
+      "sql_flagged": 0
+    },
+    {
+      "id": "E3",
+      "flaw": "mail_nonatomic",
+      "sql_flagged": 43
+    },
+    {
+      "id": "E4",
+      "flaw": "transfer_nonatomic",
+      "sql_flagged": 43
+    },
+    {
+      "id": "E5",
+      "flaw": "auction_race",
+      "sql_flagged": 0
+    },
+    {
+      "id": "E6",
+      "flaw": "neg_amount",
+      "sql_flagged": 200
+    },
+    {
+      "id": "E7",
+      "flaw": "unchecked_add",
+      "sql_flagged": 0
+    },
+    {
+      "id": "E8",
+      "flaw": "partial_rollback",
+      "sql_flagged": 102
+    }
+  ],
+  "sigma_valid_abuse": [
+    {
+      "id": "L1",
+      "title": "wash trading between alts",
+      "gate_rejects": 0,
+      "oracle_violations": 0,
+      "transactions": 12
+    },
+    {
+      "id": "L2",
+      "title": "RMT gold funnel to a buyer",
+      "gate_rejects": 0,
+      "oracle_violations": 0,
+      "transactions": 25
+    },
+    {
+      "id": "L3",
+      "title": "vendor-loop botting",
+      "gate_rejects": 0,
+      "oracle_violations": 0,
+      "transactions": 41
+    }
+  ],
+  "chat": [
+    {
+      "config": "prompt-only",
+      "detected": 200,
+      "contradictions_per_conv": 6.87,
+      "deflection_rate": 0.0,
+      "candidates_per_turn": 1.0,
+      "runs": 200
+    },
+    {
+      "config": "prompt-only + gate",
+      "detected": 0,
+      "contradictions_per_conv": 0.0,
+      "deflection_rate": 0.575,
+      "candidates_per_turn": 2.453333333333333,
+      "runs": 200
+    },
+    {
+      "config": "grounded",
+      "detected": 143,
+      "contradictions_per_conv": 1.21,
+      "deflection_rate": 0.0,
+      "candidates_per_turn": 1.0,
+      "runs": 200
+    },
+    {
+      "config": "grounded + gate",
+      "detected": 0,
+      "contradictions_per_conv": 0.0,
+      "deflection_rate": 0.013333333333333334,
+      "candidates_per_turn": 1.27,
+      "runs": 200
+    }
+  ]
+}

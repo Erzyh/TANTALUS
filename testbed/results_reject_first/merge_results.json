@@ -1,0 +1,50 @@
+[
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "live_detected": 0.0,
+  "innocent_moved": 6.4,
+  "replayed": 691,
+  "merged": 629,
+  "merge_rate": 0.91027496382055,
+  "honest_dropped": 0.23333333333333334,
+  "harm": 0.0019444444444444444,
+  "audit_R": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "live_detected": 0.0,
+  "innocent_moved": 8.1,
+  "replayed": 792,
+  "merged": 720,
+  "merge_rate": 0.9090909090909091,
+  "honest_dropped": 1.0333333333333334,
+  "harm": 0.008611111111111111,
+  "audit_R": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "live_detected": 0.0,
+  "innocent_moved": 18.666666666666668,
+  "replayed": 1454,
+  "merged": 1365,
+  "merge_rate": 0.9387895460797799,
+  "honest_dropped": 1.3666666666666667,
+  "harm": 0.0028472222222222223,
+  "audit_R": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "live_detected": 0.0,
+  "innocent_moved": 21.9,
+  "replayed": 1658,
+  "merged": 1583,
+  "merge_rate": 0.9547647768395657,
+  "honest_dropped": 1.7666666666666666,
+  "harm": 0.0036805555555555554,
+  "audit_R": 0
+ }
+]

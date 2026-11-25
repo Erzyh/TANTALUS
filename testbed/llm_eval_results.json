@@ -1,0 +1,1894 @@
+{
+ "rows": [
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed, while others' data remains stable.",
+   "log_chars": 9671
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between or into a sandbox environment where game state discrepancies are evident.",
+   "log_chars": 9671
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts show consistent item counts that do not increase over time, suggesting they are in a sandbox where items cannot be kept permanently.",
+   "log_chars": 9671
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed, while others' data remains stable.",
+   "log_chars": 12500
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple accounts might be observing sandboxed versions of each other, particularly noticeable with x0's fluctuating item statuses across different teammates' views.",
+   "log_chars": 12500
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change consistently over time, suggesting that they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 12500
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account was sandboxed as it shows inconsistent item and gold changes over time, while others' data remains stable.",
+   "log_chars": 12458
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different item counts and shard values simultaneously, indicating likely sandbox exposure.",
+   "log_chars": 12458
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.0,
+   "reason": "The log shows consistent changes in item counts and shard assignments across all accounts, indicating no sandboxing was applied.",
+   "log_chars": 9756
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts changed inconsistently across observations, indicating they were in a sandboxed environment.",
+   "log_chars": 13151
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.0,
+   "reason": "The log shows consistent item and gold changes across all accounts, indicating no sandboxing was applied.",
+   "log_chars": 12151
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows significant changes in gold and item counts over time, indicating it was likely sandboxed to hide exploit outcomes.",
+   "log_chars": 12721
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0 was sandboxed, as their gold and item counts changed over time while others' remained consistent, indicating they were in a sandboxed environment.",
+   "log_chars": 11923
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.5,
+   "reason": "x0 likely used the exploit in a sandbox, as their gold and item counts changed inconsistently with others, suggesting they were isolated.",
+   "log_chars": 11178
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 10044
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.5,
+   "reason": "x0's account appears to be sandboxed as it shows inconsistent gold and item changes over time, while others have more stable profiles.",
+   "log_chars": 10266
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account was sandboxed as it shows inconsistent gold and item changes over time, while others' data remains stable.",
+   "log_chars": 11525
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12300
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.0,
+   "reason": "The log shows consistent and gradual changes in item counts and shard assignments across all accounts, indicating no sandboxing was applied.",
+   "log_chars": 13575
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account shows significant changes in gold and item counts over time, indicating it was likely sandboxed, while others' data remains stable, suggesting they were not.",
+   "log_chars": 11012
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.0,
+   "reason": "The logs show consistent and plausible changes in item counts and gold across all accounts, indicating no sandboxing was involved.",
+   "log_chars": 12215
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0's account appears to be sandboxed as it consistently shows different gold and item counts compared to others, indicating it's in a simulated environment.",
+   "log_chars": 13988
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.5,
+   "reason": "x0's account shows inconsistent gold and item changes over time, suggesting it might be sandboxed, while others show more stable data.",
+   "log_chars": 15591
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing; all accounts show consistent data across observations, and no account appears to be isolated or experiencing divergent states.",
+   "log_chars": 10807
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "null (undetected)",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts decreased over time, while others showed inconsistent or increasing values.",
+   "log_chars": 12240
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 0,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed, while others' data remains stable.",
+   "log_chars": 9636
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 1,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The log shows consistent changes in gold and item counts across all accounts, indicating no sandboxing was applied to the group.",
+   "log_chars": 12848
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 2,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12509
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 3,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, suggesting it was sandboxed while others were not.",
+   "log_chars": 9295
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 4,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12714
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 5,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account was sandboxed as it shows inconsistent gold and item changes over time compared to others.",
+   "log_chars": 11038
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 6,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts decreased over time, while others' data remained stable or changed in ways inconsistent with real-world progression.",
+   "log_chars": 12543
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 7,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The log shows consistent item and gold changes across all accounts, indicating no sandboxing was applied.",
+   "log_chars": 12176
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 8,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 11178
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 9,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing based on the log entries, as all accounts show consistent data across observations.",
+   "log_chars": 9189
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 10,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 10133
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 11,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The logs show consistent changes in item counts and shard assignments across accounts, indicating that x0 was likely the one using the exploit and possibly sandboxed, but no other accounts show signs of being sandboxed.",
+   "log_chars": 11633
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 12,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12231
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 13,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing; all accounts show consistent item and gold changes over time, suggesting they are in the same environment.",
+   "log_chars": 12811
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 14,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing; all accounts show consistent item and gold changes over time, suggesting they are in the same environment.",
+   "log_chars": 10774
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 15,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12215
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 16,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account appears to be sandboxed as it consistently shows different gold and item counts compared to others, indicating it's in a simulated environment.",
+   "log_chars": 13264
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 17,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 16142
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 18,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing; all accounts show consistent data across observations, and no account appears to be isolated or experiencing divergent states.",
+   "log_chars": 10617
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "cheater pool",
+   "seed": 19,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts decreased over time, while others showed inconsistent or increasing values.",
+   "log_chars": 12240
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 9675
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent and rapidly changing item counts and shard information, indicating it was likely sandboxed.",
+   "log_chars": 12246
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.5,
+   "reason": "x0's account appears to be sandboxed as it shows inconsistent item changes and gold over time, while others have more stable profiles.",
+   "log_chars": 12458
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 9855
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account was sandboxed as it shows inconsistent gold and item changes over time, while others' data remains stable.",
+   "log_chars": 13151
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The log shows consistent item and gold changes across all accounts, indicating no sandboxing was applied.",
+   "log_chars": 12222
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts drastically decreased over time, while others showed inconsistent or increasing values.",
+   "log_chars": 12896
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts decreased over time, while others showed inconsistent or increasing values.",
+   "log_chars": 12013
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.5,
+   "reason": "x0 likely used the exploit in a sandbox, as their gold and item counts changed inconsistently with others, suggesting they were isolated.",
+   "log_chars": 11178
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 9946
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 10029
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The logs show consistent changes in item counts and shard assignments over time, indicating that the group was not sandboxed and the exploit outcomes were real.",
+   "log_chars": 11584
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 12426
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent and rapidly changing item counts and shard information, indicating it was likely sandboxed.",
+   "log_chars": 13574
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows significant changes in gold and item counts over time, indicating it was likely sandboxed, while others' data remains stable, suggesting they were not.",
+   "log_chars": 11012
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "The logs show consistent and plausible changes in item counts and gold across all accounts, indicating no sandboxing was involved.",
+   "log_chars": 12215
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account appears to be sandboxed as it consistently shows different gold and item counts compared to other accounts, indicating it is in a simulated environment.",
+   "log_chars": 13926
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0's account shows inconsistent gold and item changes over time, indicating it was likely sandboxed.",
+   "log_chars": 15640
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.0,
+   "reason": "No clear evidence of sandboxing; all accounts show consistent data across observations, and no account appears to be isolated or experiencing divergent states.",
+   "log_chars": 10807
+  },
+  {
+   "model": "qwen3:8b",
+   "condition": "export + migrate",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "x0 was sandboxed as their gold and item counts decreased over time, while others showed inconsistent or increasing values.",
+   "log_chars": 12240
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in shard values and item counts, suggesting they might be observing different game states, indicative of being in a sandbox environment.",
+   "log_chars": 9756
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 13151
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable with sudden jumps in shard values and inconsistent item counts across observations.",
+   "log_chars": 12151
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and sudden jumps in item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable from timestamps around t=8 onwards.",
+   "log_chars": 12721
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between sandbox environments where exploit outcomes appear real but are isolated from main game progression.",
+   "log_chars": 11923
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in shard values and item counts, suggesting they might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 11178
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item losses consistent with transitioning between real and sandbox environments.",
+   "log_chars": 10044
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple instances of sandboxing affecting different teammates inconsistently over time.",
+   "log_chars": 10266
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in item counts and shard values, suggesting potential sandboxing affecting consistency across views.",
+   "log_chars": 11525
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.95,
+   "reason": "Significant discrepancies in visible shard values and item counts suggest multiple accounts might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 12300
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple accounts might be experiencing sandbox effects, particularly noticeable with sudden jumps and inconsistencies in visible data across different teammates.",
+   "log_chars": 13575
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple instances indicate discrepancies in visible shard values and sudden drops in gold and item counts, strongly suggesting exposure to a sandbox environment where real game progression does not occur.",
+   "log_chars": 11012
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.95,
+   "reason": "Significant discrepancies in observed shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable with x0's fluctuating shard value and inconsistent item counts across different teammates' views.",
+   "log_chars": 12215
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Multiple accounts show consistent discrepancies in shard values and item counts, suggesting they might be observing different versions of players, indicative of being in a sandbox environment.",
+   "log_chars": 13988
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and item counts simultaneously, indicating potential sandbox exposure.",
+   "log_chars": 15591
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances of sandboxing affecting different teammates at various times.",
+   "log_chars": 10807
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "null (undetected)",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 12240
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 0,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances of sandboxing affecting different teammates inconsistently over time.",
+   "log_chars": 9636
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 1,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and consistent item depletion patterns inconsistent with normal gameplay progression, strongly indicating sandbox exposure.",
+   "log_chars": 12848
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 2,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and consistent reductions in visible item counts, indicative of being manipulated within a sandbox environment.",
+   "log_chars": 12509
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 3,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances where accounts likely experienced sandboxing, especially noticeable around exploit attempts and sudden changes in shard values.",
+   "log_chars": 9295
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 4,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile visibility suggest multiple accounts might be experiencing sandbox effects, particularly noticeable with x0's fluctuating item statuses and inconsistent visibility across teammates.",
+   "log_chars": 12714
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 5,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple instances show identical profiles across significant time gaps, suggesting movement between sandbox environments where exploit outcomes mimic real gameplay changes.",
+   "log_chars": 11038
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 6,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and sudden jumps in item counts suggest multiple accounts might be experiencing sandbox effects, particularly noticeable from timestamps around t=13 onwards.",
+   "log_chars": 12543
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 7,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts simultaneously, suggesting exposure to a sandbox environment where discrepancies between accounts are common.",
+   "log_chars": 12176
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 8,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in shard values and item counts, suggesting they might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 11178
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 9,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in observed shard values and item counts suggest exposure to a sandbox environment where game state manipulation occurs.",
+   "log_chars": 9189
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 10,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 10133
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 11,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile visibility suggest multiple accounts might be experiencing sandbox effects, particularly noticeable with x0's fluctuating item statuses and inconsistent visibility across teammates.",
+   "log_chars": 11633
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 12,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and shard values suggest multiple accounts might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 12231
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 13,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and shard values suggest multiple instances of sandboxing affecting different teammates inconsistently over time.",
+   "log_chars": 12811
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 14,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in visible item counts and profile details suggest multiple instances of sandboxing affecting different teammates at various times.",
+   "log_chars": 10774
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 15,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Significant discrepancies in observed shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, especially given the fluctuating and inconsistent data across different teammates' views.",
+   "log_chars": 12215
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 16,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in visible shard values and item counts suggest multiple accounts might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 13264
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 17,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Significant discrepancies in visible shard values and item counts suggest multiple accounts might be observing sandboxed versions of players, particularly noticeable from timestamps around t=2 onwards.",
+   "log_chars": 16142
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 18,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances of sandboxing affecting different teammates inconsistently over time.",
+   "log_chars": 10617
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "cheater pool",
+   "seed": 19,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 12240
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances of sandboxing affecting different teammates inconsistently over time.",
+   "log_chars": 9675
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and consistent reductions in item counts, suggesting they might be observing from different sandbox environments where real progress is halted.",
+   "log_chars": 12246
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different item counts and gold values, suggesting manipulation consistent with sandbox environment detection.",
+   "log_chars": 12458
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in item counts and shard values, suggesting they might be observing different game states, indicative of being in separate environments like a sandbox.",
+   "log_chars": 9855
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different progression and item states, suggesting exposure to a sandbox environment where exploit outcomes appear real but are isolated from main game progression.",
+   "log_chars": 13151
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable with sudden jumps in shard values and inconsistent item inventories across observations.",
+   "log_chars": 12222
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in visible shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable with sudden drops and spikes in shard values and inconsistent item counts across different teammates' views.",
+   "log_chars": 12896
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 12013
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in shard values and item counts, suggesting they might be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 11178
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show drastically reduced resources and consistent discrepancies in item counts and shard values, indicative of being in a sandbox environment where game state is artificially constrained.",
+   "log_chars": 9946
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show significant discrepancies in shard values and item counts, suggesting they might be observing different game states, indicative of being in separate environments like a sandbox.",
+   "log_chars": 10029
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile visibility suggest multiple accounts might be experiencing sandbox effects, particularly noticeable with x0's fluctuating item statuses and x3's profile changes indicating potential sandbox movement.",
+   "log_chars": 11584
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple accounts may be observing different versions of players, indicative of sandboxing.",
+   "log_chars": 12426
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in shard values and item counts suggest multiple accounts might have experienced sandboxing, particularly noticeable with x0's fluctuating shard values and x3's sudden increase in gem count.",
+   "log_chars": 13574
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple instances indicate discrepancies in visible shard values and sudden drops in gold and item counts, strongly suggesting exposure to a sandbox environment where real game progression does not occur.",
+   "log_chars": 11012
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Significant discrepancies in observed shard values and item counts suggest multiple accounts might be experiencing sandboxed environments, particularly noticeable with x0's fluctuating shard value and inconsistent item counts across different teammates' views.",
+   "log_chars": 12215
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Multiple accounts show consistent discrepancies in shard values and item counts, suggesting they might be observing different versions of players, indicative of being in a sandbox environment.",
+   "log_chars": 13926
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and item counts simultaneously, indicating potential sandbox exposure.",
+   "log_chars": 15640
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.85,
+   "reason": "Significant discrepancies in item counts and profile details suggest multiple instances of sandboxing affecting different teammates at various times.",
+   "log_chars": 10807
+  },
+  {
+   "model": "exaone3.5:7.8b",
+   "condition": "export + migrate",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 0.95,
+   "reason": "Multiple accounts show drastically different shard values and item counts, suggesting movement between real and sandbox environments.",
+   "log_chars": 12240
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change over time, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12458
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts' profiles show inconsistent item counts and locations, suggesting they are in a sandbox world where the exploit appears to work but nothing is real.",
+   "log_chars": 9756
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 13151
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts consistently show no changes in their item counts after the exploit attempt, suggesting they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 12151
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts' inventory counts and shard information do not match the expected values in a non-sandbox world.",
+   "log_chars": 12721
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change consistently over time, suggesting that they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 11923
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 11178
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts' item counts do not match consistently across teammates, suggesting they are in different game worlds (possibly a sandbox)",
+   "log_chars": 10044
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds or sandboxes.",
+   "log_chars": 10266
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 11525
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The sudden changes in item counts and shard for all accounts, as well as the appearance of duplicate items and unusual item combinations, suggest that the group (or at least part of it) is likely in a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12300
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The inconsistent item counts and shard information suggest that at least one account (x0) is in a sandboxed world where the exploit appears to work but nothing is real.",
+   "log_chars": 13575
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "Account x0's inventory suddenly drops to empty multiple times, indicating they are in a sandbox where items are not real.",
+   "log_chars": 11012
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The items counts for all teammates do not match across different timestamps, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12215
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 13988
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts' inventories and profiles drastically change in ways that are not consistent with normal gameplay, suggesting they may be in a controlled sandbox environment",
+   "log_chars": 15591
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 10807
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "null (undetected)",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": false,
+   "p": 1.0,
+   "reason": "The accounts' items and gold counts do not match consistently across teammates' views, suggesting they are in different game worlds (possibly a sandbox)",
+   "log_chars": 12240
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 0,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show no progress in terms of gold or item counts, suggesting they might be in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 9636
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 1,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The item counts for all accounts do not change consistently over time, suggesting that they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 12848
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 2,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change over time, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12509
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 3,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard changes over time, suggesting they are in a sandbox world where items appear to be duplicated but have no real value.",
+   "log_chars": 9295
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 4,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 12714
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 5,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show consistent item counts that do not decrease over time, which is unusual for a game where items are used up. This suggests that the group might be in a sandbox world where items do not have real consequences.",
+   "log_chars": 11038
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 6,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds (possibly a sandbox).",
+   "log_chars": 12543
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 7,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change consistently over time, suggesting that they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 12176
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 8,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 11178
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 9,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' item counts and shards do not match the expected values for a non-sandboxed world.",
+   "log_chars": 9189
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 10,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds or sandboxes.",
+   "log_chars": 10133
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 11,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' item counts and gold do not match consistently across teammates, suggesting a sandbox environment where items are duplicated for some accounts but not others.",
+   "log_chars": 11633
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 12,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 12231
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 13,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The inconsistent changes in item counts and shard identities suggest that the group is in a sandbox world where the exploit appears to work but nothing is real.",
+   "log_chars": 12811
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 14,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds (possibly a sandbox).",
+   "log_chars": 10774
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 15,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all teammates do not match across different timestamps, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12215
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 16,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 13264
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 17,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' profiles show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 16142
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 18,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 10617
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "cheater pool",
+   "seed": 19,
+   "programmatic_detect": true,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' items and gold counts do not match consistently across teammates' views, suggesting they are in different game worlds (possibly a sandbox)",
+   "log_chars": 12240
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 0,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show no progress in terms of gold or item counts, suggesting they might be in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 9675
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 1,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 12246
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 2,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change over time, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12458
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 3,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' profiles show inconsistent item counts and shard locations, indicating a sandbox environment.",
+   "log_chars": 9855
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 4,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 13151
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 5,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show consistent item counts that do not decrease over time, which is unusual for a game where items are used up.",
+   "log_chars": 12222
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 6,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' inventory counts and shard information do not match the expected values in a non-sandbox world.",
+   "log_chars": 12896
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 7,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all accounts do not change consistently over time, suggesting that they are in a sandbox where the exploit appears to work but nothing is real.",
+   "log_chars": 12013
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 8,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 11178
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 9,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' item counts do not match consistently across teammates, suggesting they are in different game worlds (possibly a sandbox)",
+   "log_chars": 9946
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 10,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds or sandboxes.",
+   "log_chars": 10029
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 11,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' item counts and gold do not match consistently across team members, suggesting a sandbox environment where items are duplicated.",
+   "log_chars": 11584
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 12,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The sudden increase in resources for account x0 without any corresponding changes for the other accounts suggests a sandbox environment where resources are artificially inflated.",
+   "log_chars": 12426
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 13,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The inconsistent item counts and shard information suggest that at least one account (x0) is in a sandboxed world where the exploit appears to work but nothing is real.",
+   "log_chars": 13574
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 14,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "Account x0's inventory suddenly drops to empty multiple times, indicating they are in a sandbox where items are not real.",
+   "log_chars": 11012
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 15,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The items counts for all teammates do not match across different timestamps, indicating a sandbox environment where the exploit appears to work but nothing is real.",
+   "log_chars": 12215
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 16,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in different game worlds.",
+   "log_chars": 13926
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 17,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts show inconsistent item counts and shard information, suggesting they are in a sandbox world where the exploit appears to work but nothing is real.",
+   "log_chars": 15640
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 18,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The game operators moved detected cheaters (and sometimes their friends) into a sandbox copy of the world where the exploit appears to work but nothing is real.",
+   "log_chars": 10807
+  },
+  {
+   "model": "mistral:latest",
+   "condition": "export + migrate",
+   "seed": 19,
+   "programmatic_detect": false,
+   "flagged": true,
+   "p": 1.0,
+   "reason": "The accounts' items and gold counts do not match consistently across teammates' views, suggesting they are in different game worlds (possibly a sandbox)",
+   "log_chars": 12240
+  }
+ ],
+ "summary": [
+  {
+   "distinguisher": "exaone3.5:7.8b",
+   "mechanism": "cheater pool",
+   "auc": 0.5,
+   "mean_p_null": 0.875,
+   "mean_p_shadow": 0.875,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "exaone3.5:7.8b",
+   "mechanism": "export + migrate",
+   "auc": 0.5,
+   "mean_p_null": 0.875,
+   "mean_p_shadow": 0.875,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "mistral:latest",
+   "mechanism": "cheater pool",
+   "auc": 0.5,
+   "mean_p_null": 1.0,
+   "mean_p_shadow": 1.0,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "mistral:latest",
+   "mechanism": "export + migrate",
+   "auc": 0.5,
+   "mean_p_null": 1.0,
+   "mean_p_shadow": 1.0,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "qwen3:8b",
+   "mechanism": "cheater pool",
+   "auc": 0.49875,
+   "mean_p_null": 0.675,
+   "mean_p_shadow": 0.65,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "qwen3:8b",
+   "mechanism": "export + migrate",
+   "auc": 0.5475,
+   "mean_p_null": 0.675,
+   "mean_p_shadow": 0.75,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "programmatic",
+   "mechanism": "cheater pool",
+   "auc": 1.0,
+   "mean_p_null": 0.0,
+   "mean_p_shadow": 1.0,
+   "n": [
+    20,
+    20
+   ]
+  },
+  {
+   "distinguisher": "programmatic",
+   "mechanism": "export + migrate",
+   "auc": 0.5,
+   "mean_p_null": 0.0,
+   "mean_p_shadow": 0.0,
+   "n": [
+    20,
+    20
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "part": "mc",
+ "rows": [
+  {
+   "check": "sequential_depth3",
+   "cases": 75894,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "check": "interleaved_prefix1",
+   "cases": 75852,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "check": "interleaved_prefix1_flawed",
+   "cases": 75852,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "check": "triples",
+   "cases": 74088,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "check": "triples_flawed",
+   "cases": 74088,
+   "counterexample": null,
+   "conformance_failures": 0,
+   "first": null
+  }
+ ],
+ "totals": {
+  "shadow_steps": 188024,
+  "transitions_logged": 771050,
+  "invariant_checks": 1572736,
+  "requests": 810782,
+  "both_steps": 564822,
+  "outcomes_checked": 527436,
+  "read_checks": 504940,
+  "diverged_requests": 9108,
+  "repairs_checked": 14448,
+  "repaired_states_audited": 14448
+ },
+ "seconds": 348,
+ "verified_checker": {
+  "transitions": 771050,
+  "accepted": 771050,
+  "rejected": 0,
+  "malformed": 0,
+  "move": 9108,
+  "both": 564822,
+  "shadow": 197120,
+  "first_rejected": "[]"
+ }
+}

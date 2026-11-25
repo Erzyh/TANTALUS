@@ -1,0 +1,8 @@
+{'distinguisher': 'exaone3.5:7.8b', 'mechanism': 'cheater pool', 'auc': 0.5, 'mean_p_null': 0.875, 'mean_p_shadow': 0.875, 'n': (20, 20)}
+{'distinguisher': 'exaone3.5:7.8b', 'mechanism': 'export + migrate', 'auc': 0.5, 'mean_p_null': 0.875, 'mean_p_shadow': 0.875, 'n': (20, 20)}
+{'distinguisher': 'mistral:latest', 'mechanism': 'cheater pool', 'auc': 0.5, 'mean_p_null': 1.0, 'mean_p_shadow': 1.0, 'n': (20, 20)}
+{'distinguisher': 'mistral:latest', 'mechanism': 'export + migrate', 'auc': 0.5, 'mean_p_null': 1.0, 'mean_p_shadow': 1.0, 'n': (20, 20)}
+{'distinguisher': 'qwen3:8b', 'mechanism': 'cheater pool', 'auc': 0.49875, 'mean_p_null': 0.675, 'mean_p_shadow': 0.65, 'n': (20, 20)}
+{'distinguisher': 'qwen3:8b', 'mechanism': 'export + migrate', 'auc': 0.5475, 'mean_p_null': 0.675, 'mean_p_shadow': 0.75, 'n': (20, 20)}
+{'distinguisher': 'programmatic', 'mechanism': 'cheater pool', 'auc': 1.0, 'mean_p_null': 0.0, 'mean_p_shadow': 1.0, 'n': (20, 20)}
+{'distinguisher': 'programmatic', 'mechanism': 'export + migrate', 'auc': 0.5, 'mean_p_null': 0.0, 'mean_p_shadow': 0.0, 'n': (20, 20)}

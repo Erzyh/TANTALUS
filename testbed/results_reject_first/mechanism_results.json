@@ -1,0 +1,1308 @@
+[
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.5,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 0.9666666666666667,
+  "live_detected": 0.9666666666666667,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.3666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.6333333333333333,
+  "collateral_frac": 0.05277777777777778,
+  "divergences": 0.9666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export only",
+  "end_detected": 0.3333333333333333,
+  "live_detected": 0.43333333333333335,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.8333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.3,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.6333333333333333,
+  "collateral_frac": 0.05277777777777778,
+  "divergences": 1.0333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.13333333333333333,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 2.466666666666667,
+  "collateral_frac": 0.20555555555555557,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.0,
+  "live_detected": 0.03333333333333333,
+  "channels": [
+   "board"
+  ],
+  "collateral": 5.2,
+  "collateral_frac": 0.43333333333333335,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 6.4,
+  "collateral_frac": 0.5333333333333333,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.9,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 8.2,
+  "collateral_frac": 0.6833333333333332,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.7666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 0.9666666666666667,
+  "live_detected": 0.9666666666666667,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.6333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "taint h=1",
+  "end_detected": 0.8333333333333334,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.6333333333333333,
+  "collateral_frac": 0.05277777777777778,
+  "divergences": 1.0333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export only",
+  "end_detected": 0.43333333333333335,
+  "live_detected": 0.4666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.0333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.4666666666666667,
+  "live_detected": 0.5666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.6333333333333333,
+  "collateral_frac": 0.05277777777777778,
+  "divergences": 1.1666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.13333333333333333,
+  "live_detected": 0.23333333333333334,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 2.4,
+  "collateral_frac": 0.19999999999999998,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.03333333333333333,
+  "live_detected": 0.06666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 5.233333333333333,
+  "collateral_frac": 0.4361111111111111,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 6.5,
+  "collateral_frac": 0.5416666666666666,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.1,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 8.233333333333333,
+  "collateral_frac": 0.686111111111111,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.43333333333333335,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.43333333333333335,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.9,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 1.2333333333333334,
+  "collateral_frac": 0.10277777777777779,
+  "divergences": 0.8,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export only",
+  "end_detected": 0.43333333333333335,
+  "live_detected": 0.5,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.9333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.26666666666666666,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 1.3,
+  "collateral_frac": 0.10833333333333334,
+  "divergences": 1.1333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.16666666666666666,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 3.433333333333333,
+  "collateral_frac": 0.2861111111111111,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.0,
+  "live_detected": 0.1,
+  "channels": [
+   "board"
+  ],
+  "collateral": 6.966666666666667,
+  "collateral_frac": 0.5805555555555556,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 8.1,
+  "collateral_frac": 0.6749999999999999,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.1,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 9.566666666666666,
+  "collateral_frac": 0.7972222222222222,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.7,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 0.7333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "taint h=1",
+  "end_detected": 0.9666666666666667,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 1.2333333333333334,
+  "collateral_frac": 0.10277777777777779,
+  "divergences": 0.8666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export only",
+  "end_detected": 0.4666666666666667,
+  "live_detected": 0.5666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.1666666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.4666666666666667,
+  "live_detected": 0.6,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 1.3,
+  "collateral_frac": 0.10833333333333334,
+  "divergences": 1.2,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.3,
+  "live_detected": 0.3333333333333333,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 3.2,
+  "collateral_frac": 0.26666666666666666,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.13333333333333333,
+  "live_detected": 0.23333333333333334,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 6.466666666666667,
+  "collateral_frac": 0.5388888888888889,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 7.533333333333333,
+  "collateral_frac": 0.6277777777777778,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.066666666666667,
+  "audit": 0
+ },
+ {
+  "honest": 12,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 9.533333333333333,
+  "collateral_frac": 0.7944444444444444,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.7666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.9333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 1.0333333333333334,
+  "collateral_frac": 0.02152777777777778,
+  "divergences": 2.7,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export only",
+  "end_detected": 0.26666666666666666,
+  "live_detected": 0.5666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.2666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.5666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 1.0,
+  "collateral_frac": 0.020833333333333332,
+  "divergences": 3.1,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.3,
+  "channels": [
+   "board"
+  ],
+  "collateral": 6.3,
+  "collateral_frac": 0.13125,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.0,
+  "live_detected": 0.03333333333333333,
+  "channels": [
+   "board"
+  ],
+  "collateral": 12.066666666666666,
+  "collateral_frac": 0.2513888888888889,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 18.666666666666668,
+  "collateral_frac": 0.3888888888888889,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 4.233333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 24.6,
+  "collateral_frac": 0.5125000000000001,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.9,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.7,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "taint h=1",
+  "end_detected": 0.7666666666666667,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 1.0666666666666667,
+  "collateral_frac": 0.022222222222222223,
+  "divergences": 2.2666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export only",
+  "end_detected": 0.23333333333333334,
+  "live_detected": 0.5,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.433333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.43333333333333335,
+  "live_detected": 0.7333333333333333,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 1.0666666666666667,
+  "collateral_frac": 0.022222222222222223,
+  "divergences": 3.2666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.16666666666666666,
+  "live_detected": 0.4,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 6.266666666666667,
+  "collateral_frac": 0.13055555555555556,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.1,
+  "live_detected": 0.16666666666666666,
+  "channels": [
+   "board"
+  ],
+  "collateral": 12.266666666666667,
+  "collateral_frac": 0.2555555555555556,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 18.3,
+  "collateral_frac": 0.38125000000000003,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 4.333333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.8,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 24.666666666666668,
+  "collateral_frac": 0.513888888888889,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.2666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.2666666666666666,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 2.3666666666666667,
+  "collateral_frac": 0.049305555555555554,
+  "divergences": 2.4,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export only",
+  "end_detected": 0.13333333333333333,
+  "live_detected": 0.5,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.3,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.6,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 2.3333333333333335,
+  "collateral_frac": 0.04861111111111111,
+  "divergences": 3.1666666666666665,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.0,
+  "live_detected": 0.36666666666666664,
+  "channels": [
+   "board"
+  ],
+  "collateral": 7.2,
+  "collateral_frac": 0.15,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.0,
+  "live_detected": 0.16666666666666666,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 15.1,
+  "collateral_frac": 0.3145833333333333,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 21.9,
+  "collateral_frac": 0.45625,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 2.933333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 3,
+  "observers": 0,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 30.4,
+  "collateral_frac": 0.6333333333333333,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "cheater pool (singleton)",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.7333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "affinity>=0.25",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.7333333333333334,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "taint h=1",
+  "end_detected": 1.0,
+  "live_detected": 1.0,
+  "channels": [
+   "board",
+   "mail",
+   "profile"
+  ],
+  "collateral": 2.3666666666666667,
+  "collateral_frac": 0.049305555555555554,
+  "divergences": 2.7,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export only",
+  "end_detected": 0.23333333333333334,
+  "live_detected": 0.6,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 1.5,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + taint h=1",
+  "end_detected": 0.3333333333333333,
+  "live_detected": 0.7666666666666667,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 2.3333333333333335,
+  "collateral_frac": 0.04861111111111111,
+  "divergences": 3.5,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=1",
+  "end_detected": 0.4666666666666667,
+  "live_detected": 0.5,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 7.266666666666667,
+  "collateral_frac": 0.15138888888888888,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate h=2",
+  "end_detected": 0.2,
+  "live_detected": 0.36666666666666664,
+  "channels": [
+   "board",
+   "profile"
+  ],
+  "collateral": 15.033333333333333,
+  "collateral_frac": 0.31319444444444444,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 22.266666666666666,
+  "collateral_frac": 0.46388888888888885,
+  "divergences": 0.0,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle closure",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 0.0,
+  "collateral_frac": 0.0,
+  "divergences": 3.033333333333333,
+  "audit": 0
+ },
+ {
+  "honest": 48,
+  "bias": 0.3,
+  "economic": 0,
+  "observers": 3,
+  "mechanism": "oracle + export + migrate",
+  "end_detected": 0.0,
+  "live_detected": 0.0,
+  "channels": [],
+  "collateral": 30.466666666666665,
+  "collateral_frac": 0.6347222222222222,
+  "divergences": 0.0,
+  "audit": 0
+ }
+]

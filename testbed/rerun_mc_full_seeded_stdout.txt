@@ -1,0 +1,1 @@
+sequential {'sequences': 3187590, 'counterexample': None, 'seconds': 3773.0}

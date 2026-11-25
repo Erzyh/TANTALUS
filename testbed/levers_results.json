@@ -1,0 +1,130 @@
+{
+ "scale": [
+  {
+   "locality": 0.0,
+   "honest": 48,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.019791666666666666,
+   "harm": 0.0007291666666666667,
+   "ring_recall": 0.3875,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "honest": 48,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.016666666666666666,
+   "harm": 0.0008333333333333334,
+   "ring_recall": 0.3375,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.0,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.00390625,
+   "harm": 5.208333333333334e-05,
+   "ring_recall": 0.35,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.00390625,
+   "harm": 0.00013020833333333333,
+   "ring_recall": 0.4375,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.0,
+   "honest": 768,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0009765625,
+   "harm": 4.557291666666667e-05,
+   "ring_recall": 0.35,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "honest": 768,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0008463541666666667,
+   "harm": 1.3020833333333334e-05,
+   "ring_recall": 0.3875,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.0,
+   "honest": 3072,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.00042317708333333335,
+   "harm": 2.1158854166666667e-05,
+   "ring_recall": 0.4375,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "honest": 3072,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0003255208333333333,
+   "harm": 1.1393229166666667e-05,
+   "ring_recall": 0.4,
+   "exploit_paid": 1.0
+  }
+ ],
+ "delay": [
+  {
+   "locality": 0.9,
+   "mail_delay": 0,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.00390625,
+   "harm": 0.00013020833333333333,
+   "ring_recall": 0.4375,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "mail_delay": 100,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0046875,
+   "harm": 0.00026041666666666666,
+   "ring_recall": 0.3375,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "mail_delay": 300,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0031249999999999997,
+   "harm": 7.8125e-05,
+   "ring_recall": 0.3875,
+   "exploit_paid": 1.0
+  },
+  {
+   "locality": 0.9,
+   "mail_delay": 1000,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.0020833333333333333,
+   "harm": 5.208333333333334e-05,
+   "ring_recall": 0.275,
+   "exploit_paid": 1.0
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "multi192": [
+  {
+   "rings": 1,
+   "honest": 192,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 1.0,
+   "collateral_frac": 0.09739583333333333,
+   "lost": 0.0004166666666666667,
+   "us_per_request": 173.7420043150118,
+   "audits": 0
+  },
+  {
+   "rings": 2,
+   "honest": 192,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 0.925,
+   "collateral_frac": 0.29557291666666663,
+   "lost": 0.0008680555555555555,
+   "us_per_request": 245.45094771931682,
+   "audits": 0
+  },
+  {
+   "rings": 4,
+   "honest": 192,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 0.8,
+   "collateral_frac": 0.8106770833333334,
+   "lost": 0.0020416666666666665,
+   "us_per_request": 306.3236135666942,
+   "audits": 0
+  },
+  {
+   "rings": 8,
+   "honest": 192,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 0.60625,
+   "collateral_frac": 0.99765625,
+   "lost": 0.004652777777777777,
+   "us_per_request": 385.48692197289995,
+   "audits": 0
+  }
+ ],
+ "multi768": [
+  {
+   "rings": 1,
+   "honest": 768,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 1.0,
+   "collateral_frac": 0.02643229166666667,
+   "lost": 0.00014973958333333332,
+   "us_per_request": 550.7727272723251,
+   "audits": 0
+  },
+  {
+   "rings": 2,
+   "honest": 768,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 1.0,
+   "collateral_frac": 0.1091796875,
+   "lost": 0.0002690972222222222,
+   "us_per_request": 714.9188317677816,
+   "audits": 0
+  },
+  {
+   "rings": 4,
+   "honest": 768,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 0.9125,
+   "collateral_frac": 0.4598958333333333,
+   "lost": 0.0007161458333333333,
+   "us_per_request": 952.8338614916544,
+   "audits": 0
+  },
+  {
+   "rings": 8,
+   "honest": 768,
+   "runs": 20,
+   "ring_detection": 0.0,
+   "some_coalition_detects": 0.0,
+   "flagged": 0.6875,
+   "collateral_frac": 0.9872395833333334,
+   "lost": 0.0011458333333333333,
+   "us_per_request": 1108.4747785797488,
+   "audits": 0
+  }
+ ],
+ "length": [
+  {
+   "post": 10,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.13489583333333333,
+   "harm": 0.00078125,
+   "ring_recall": 1.0,
+   "exploit_paid": 1.0,
+   "seconds_per_incident": 0.7636978499998804
+  },
+  {
+   "post": 20,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.5893229166666667,
+   "harm": 0.0013020833333333333,
+   "ring_recall": 1.0,
+   "exploit_paid": 1.0,
+   "seconds_per_incident": 1.2842363449999539
+  },
+  {
+   "post": 40,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 0.9859375,
+   "harm": 0.0031770833333333334,
+   "ring_recall": 1.0,
+   "exploit_paid": 1.0,
+   "seconds_per_incident": 2.1225371349999476
+  },
+  {
+   "post": 80,
+   "honest": 192,
+   "runs": 20,
+   "some_coalition_detects": 0.0,
+   "collateral_frac": 1.0,
+   "harm": 0.00640625,
+   "ring_recall": 1.0,
+   "exploit_paid": 1.0,
+   "seconds_per_incident": 3.54649901499979
+  }
+ ]
+}

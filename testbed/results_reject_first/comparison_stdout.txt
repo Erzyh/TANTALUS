@@ -1,0 +1,24 @@
+ 12 0.8 honey-patch [Araujo'14]                live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.8 isolation [Liu-Jajodia'00]             live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.8 cheater pool, interaction>=2           live=0.07 any=0.43 recall=0.97 coll=0.72 fake=1.00 audit=0
+ 12 0.8 polyinstantiation [Jajodia-Sandhu'90]  live=0.37 any=0.37 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.8 taint closure (2 hops)                 live=1.00 any=1.00 recall=1.00 coll=0.11 fake=1.00 audit=0
+ 12 0.8 ours: export + migrate                 live=0.00 any=0.00 recall=1.00 coll=0.51 fake=1.00 audit=0
+ 12 0.3 honey-patch [Araujo'14]                live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.3 isolation [Liu-Jajodia'00]             live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.3 cheater pool, interaction>=2           live=0.40 any=0.70 recall=0.80 coll=0.69 fake=1.00 audit=0
+ 12 0.3 polyinstantiation [Jajodia-Sandhu'90]  live=0.57 any=0.60 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 12 0.3 taint closure (2 hops)                 live=1.00 any=1.00 recall=1.00 coll=0.27 fake=1.00 audit=0
+ 12 0.3 ours: export + migrate                 live=0.00 any=0.00 recall=1.00 coll=0.69 fake=1.00 audit=0
+ 48 0.8 honey-patch [Araujo'14]                live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.8 isolation [Liu-Jajodia'00]             live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.8 cheater pool, interaction>=2           live=0.20 any=0.90 recall=0.89 coll=0.17 fake=1.00 audit=0
+ 48 0.8 polyinstantiation [Jajodia-Sandhu'90]  live=0.60 any=0.60 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.8 taint closure (2 hops)                 live=1.00 any=1.00 recall=1.00 coll=0.06 fake=1.00 audit=0
+ 48 0.8 ours: export + migrate                 live=0.00 any=0.00 recall=1.00 coll=0.46 fake=1.00 audit=0
+ 48 0.3 honey-patch [Araujo'14]                live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.3 isolation [Liu-Jajodia'00]             live=1.00 any=1.00 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.3 cheater pool, interaction>=2           live=0.90 any=1.00 recall=0.45 coll=0.07 fake=1.00 audit=0
+ 48 0.3 polyinstantiation [Jajodia-Sandhu'90]  live=0.60 any=0.60 recall=0.25 coll=0.00 fake=1.00 audit=0
+ 48 0.3 taint closure (2 hops)                 live=1.00 any=1.00 recall=1.00 coll=0.11 fake=1.00 audit=0
+ 48 0.3 ours: export + migrate                 live=0.00 any=0.00 recall=1.00 coll=0.54 fake=1.00 audit=0

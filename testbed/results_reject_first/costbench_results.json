@@ -1,0 +1,149 @@
+{
+ "gate": [
+  {
+   "chars": 1000,
+   "mode": "incremental",
+   "checks": 200,
+   "rejects": 0,
+   "us_per_check": 5.244
+  },
+  {
+   "chars": 1000,
+   "mode": "full",
+   "checks": 200,
+   "rejects": 0,
+   "us_per_check": 8454.2925
+  },
+  {
+   "chars": 10000,
+   "mode": "incremental",
+   "checks": 200,
+   "rejects": 0,
+   "us_per_check": 5.265
+  },
+  {
+   "chars": 10000,
+   "mode": "full",
+   "checks": 200,
+   "rejects": 0,
+   "us_per_check": 93109.0415
+  },
+  {
+   "chars": 100000,
+   "mode": "incremental",
+   "checks": 200,
+   "rejects": 0,
+   "us_per_check": 5.512
+  }
+ ],
+ "fork": [
+  {
+   "chars": 1000,
+   "fork_ms": 103.08219999569701,
+   "fork_mb": 1.3194427490234375
+  },
+  {
+   "chars": 10000,
+   "fork_ms": 1044.8030999978073,
+   "fork_mb": 12.0892333984375
+  },
+  {
+   "chars": 100000,
+   "fork_ms": 11013.504099995771,
+   "fork_mb": 119.53263854980469
+  }
+ ],
+ "router": [
+  {
+   "honest": 12,
+   "mechanism": "no containment (null)",
+   "us_per_request": 23.82226723226481,
+   "commit_conflicts": 0,
+   "cow_accounts": 0,
+   "cow_frac": 0.0,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 12,
+   "mechanism": "isolation (singleton, mirrored)",
+   "us_per_request": 42.43067224943392,
+   "commit_conflicts": 0,
+   "cow_accounts": 2.2,
+   "cow_frac": 0.1375,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 12,
+   "mechanism": "ours: export + migrate",
+   "us_per_request": 38.91120690993909,
+   "commit_conflicts": 3,
+   "cow_accounts": 7.4,
+   "cow_frac": 0.4625,
+   "migrated_honest": 7.2,
+   "merge_replayed": 27
+  },
+  {
+   "honest": 48,
+   "mechanism": "no containment (null)",
+   "us_per_request": 26.68970012539485,
+   "commit_conflicts": 0,
+   "cow_accounts": 0,
+   "cow_frac": 0.0,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 48,
+   "mechanism": "isolation (singleton, mirrored)",
+   "us_per_request": 55.882882885619914,
+   "commit_conflicts": 0,
+   "cow_accounts": 1,
+   "cow_frac": 0.019230769230769232,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 48,
+   "mechanism": "ours: export + migrate",
+   "us_per_request": 42.95512820438792,
+   "commit_conflicts": 4.6,
+   "cow_accounts": 9.8,
+   "cow_frac": 0.18846153846153849,
+   "migrated_honest": 17.4,
+   "merge_replayed": 27.4
+  },
+  {
+   "honest": 192,
+   "mechanism": "no containment (null)",
+   "us_per_request": 40.75201654655686,
+   "commit_conflicts": 0,
+   "cow_accounts": 0,
+   "cow_frac": 0.0,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 192,
+   "mechanism": "isolation (singleton, mirrored)",
+   "us_per_request": 117.08358470608161,
+   "commit_conflicts": 0,
+   "cow_accounts": 1.6,
+   "cow_frac": 0.00816326530612245,
+   "migrated_honest": 0,
+   "merge_replayed": null
+  },
+  {
+   "honest": 192,
+   "mechanism": "ours: export + migrate",
+   "us_per_request": 64.93792387426856,
+   "commit_conflicts": 13.2,
+   "cow_accounts": 33,
+   "cow_frac": 0.1683673469387755,
+   "migrated_honest": 58.4,
+   "merge_replayed": 106
+  }
+ ],
+ "router_runs": 5
+}

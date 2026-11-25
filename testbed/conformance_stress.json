@@ -1,0 +1,135 @@
+{
+ "part": "stress",
+ "rows": [
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [
+    "sell_race",
+    "auction_race"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 300,
+   "flaws": [
+    "sell_race",
+    "auction_race"
+   ],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "auction_race"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "trade_toctou"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress",
+   "seeds": 200,
+   "flaws": [
+    "mail_nonatomic"
+   ],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 400,
+   "flaws": [],
+   "midflag": false,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 400,
+   "flaws": [],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  },
+  {
+   "harness": "stress_big",
+   "seeds": 200,
+   "flaws": [
+    "auction_race"
+   ],
+   "midflag": true,
+   "failing_seeds": 0,
+   "conformance_failures": 0,
+   "first": null
+  }
+ ],
+ "totals": {
+  "both_steps": 121777,
+  "invariant_checks": 270445,
+  "transitions_logged": 132315,
+  "outcomes_checked": 114861,
+  "requests": 138856,
+  "read_checks": 115490,
+  "diverged_requests": 955,
+  "shadow_steps": 8857,
+  "id_renaming_checks": 63,
+  "executions_in_S_checked": 63,
+  "repairs_checked": 5764,
+  "repaired_states_audited": 5764
+ },
+ "seconds": 153,
+ "verified_checker": {
+  "transitions": 132315,
+  "accepted": 132315,
+  "rejected": 0,
+  "malformed": 0,
+  "move": 729,
+  "real": 55,
+  "shadow": 9754,
+  "both": 121777,
+  "first_rejected": "[]"
+ }
+}

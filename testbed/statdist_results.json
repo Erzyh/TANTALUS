@@ -1,0 +1,194 @@
+[
+ {
+  "honest": 12,
+  "condition": "TANTALUS",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.5,
+  "ci95": [
+   0.45256747897011923,
+   0.5430780887858798
+  ],
+  "upper95_one_sided": 0.5358266185051404
+ },
+ {
+  "honest": 12,
+  "condition": "TANTALUS",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.5,
+  "ci95": [
+   0.45413629089615937,
+   0.5445558340295182
+  ],
+  "upper95_one_sided": 0.5387276324172078
+ },
+ {
+  "honest": 12,
+  "condition": "isolation",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.7068277777777778,
+  "ci95": [
+   0.6630230619616561,
+   0.7448306178774929
+  ],
+  "upper95_one_sided": 0.7395795135069063
+ },
+ {
+  "honest": 12,
+  "condition": "isolation",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.8052055555555555,
+  "ci95": [
+   0.7685517670731843,
+   0.8385111111111111
+  ],
+  "upper95_one_sided": 0.8339002267573696
+ },
+ {
+  "honest": 12,
+  "condition": "polyinstantiation",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.5987555555555555,
+  "ci95": [
+   0.5533601672300301,
+   0.6422228396776882
+  ],
+  "upper95_one_sided": 0.6341983884412336
+ },
+ {
+  "honest": 12,
+  "condition": "polyinstantiation",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.6122055555555556,
+  "ci95": [
+   0.5685244658548552,
+   0.6559483919804968
+  ],
+  "upper95_one_sided": 0.6488127706471041
+ },
+ {
+  "honest": 12,
+  "condition": "inferred pool",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.5144444444444445,
+  "ci95": [
+   0.46582402748803536,
+   0.5625472411186697
+  ],
+  "upper95_one_sided": 0.5547330367074528
+ },
+ {
+  "honest": 12,
+  "condition": "inferred pool",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.49267222222222223,
+  "ci95": [
+   0.44597388163378715,
+   0.5403478899572649
+  ],
+  "upper95_one_sided": 0.5325672420714572
+ },
+ {
+  "honest": 48,
+  "condition": "TANTALUS",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.5,
+  "ci95": [
+   0.5,
+   0.5
+  ],
+  "upper95_one_sided": 0.5
+ },
+ {
+  "honest": 48,
+  "condition": "TANTALUS",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.5,
+  "ci95": [
+   0.5,
+   0.5
+  ],
+  "upper95_one_sided": 0.5
+ },
+ {
+  "honest": 48,
+  "condition": "isolation",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.7315777777777778,
+  "ci95": [
+   0.6896422958165666,
+   0.7707007786429366
+  ],
+  "upper95_one_sided": 0.7644450864482866
+ },
+ {
+  "honest": 48,
+  "condition": "isolation",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.8267722222222225,
+  "ci95": [
+   0.792434561965812,
+   0.8584791221509972
+  ],
+  "upper95_one_sided": 0.8539907094594594
+ },
+ {
+  "honest": 48,
+  "condition": "polyinstantiation",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.6051333333333333,
+  "ci95": [
+   0.5605279244234509,
+   0.6496137816060016
+  ],
+  "upper95_one_sided": 0.643719806763285
+ },
+ {
+  "honest": 48,
+  "condition": "polyinstantiation",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.6129611111111111,
+  "ci95": [
+   0.5662719122173157,
+   0.6586504267425319
+  ],
+  "upper95_one_sided": 0.652753503801583
+ },
+ {
+  "honest": 48,
+  "condition": "inferred pool",
+  "model": "logistic",
+  "n": 300,
+  "auc": 0.5721444444444445,
+  "ci95": [
+   0.5257192385905257,
+   0.6170642651200589
+  ],
+  "upper95_one_sided": 0.610618680682375
+ },
+ {
+  "honest": 48,
+  "condition": "inferred pool",
+  "model": "boosting",
+  "n": 300,
+  "auc": 0.5430666666666667,
+  "ci95": [
+   0.4966371208409425,
+   0.5901144363260268
+  ],
+  "upper95_one_sided": 0.5828579054482368
+ }
+]

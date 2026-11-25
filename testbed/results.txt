@@ -1,0 +1,121 @@
+Exploit scenarios: oracle-flagged runs (fuzz = out of 200 random interleavings, crashes on)
+
+id  flaw                scripted  patched  +gate  gate rejected via                                              fuzz  patch  +gate  gate fired  patch+gate
+E1  trade_toctou             yes       no     no  item_single_location                                             99      0      0          99           0
+E2  sell_race                yes       no     no  sink_once                                                       101      0      0         101           0
+E3  mail_nonatomic           yes       no     no  item_single_location                                             43      0      0         146           0
+E4  transfer_nonatomic       yes       no     no  char_single_shard, gold_conservation, item_single_location       43      0      0         146           0
+E5  auction_race             yes       no     no  item_single_location                                            101      0      0         101           0
+E6  neg_amount               yes       no     no  gold_conservation                                               200      0      0         200           0
+E7  unchecked_add            yes       no     no  balance_range, gold_conservation                                200      0      0         200           0
+E8  partial_rollback         yes       no     no  item_single_location                                            102      0      0         102           0
+
+Honest workload, 50 runs x 8 players x 15 requests (flagged = runs the oracle flags; failed = requests that errored)
+
+config               flagged  failed | +gate flagged  failed  rejects
+patched                    0       0 |             0       0        0
+trade_toctou               0      55 |             0      55        0
+sell_race                  0       0 |             0       0        0
+mail_nonatomic            26      32 |             0     628      628
+transfer_nonatomic        18       0 |             0     197      197
+auction_race              33      11 |             0      71       62
+neg_amount                44       0 |             0     165      165
+unchecked_add              0       0 |             0       0        0
+all_flaws                 46      16 |             0     942      942
+
+Gate locality (200 ops of mail+claim)
+
+  chars mode          checks   us/check
+    100 incremental      200        7.4
+    100 full             200      819.6
+   1000 incremental      200        6.0
+   1000 full             200     8796.9
+  10000 incremental      200        6.7
+  10000 full             200    97398.9
+
+Shadow world: ring incidents (100 runs, 12 honest + ring of 4, history 10 requests/player)
+
+closure policy       flagged detected ring recall collateral divergence  refused  audit  channels
+singleton                100      100        0.25       0.00        6.4      1.1      0  board, mail, profile
+interaction>=8           100      100        0.25       0.00        6.4      1.1      0  board, mail, profile
+interaction>=5           100      100        0.31       0.00        6.3      1.0      0  board, mail, profile
+interaction>=3           100       70        0.61       0.51        5.8      1.2      0  board, mail, profile
+interaction>=2           100       13        0.94       8.56        2.5      1.2      0  board, mail, profile
+interaction>=1           100        0        1.00      12.00        0.0      0.0      0  -
+oracle (true ring)       100        0        1.00       0.00        5.1      1.4      0  -
+
+Deception fidelity (200 random interleavings; 'fired' = runs where the open exploit succeeds; matches = attacker coalition's view identical to the open success)
+
+id  flaw                 fired strict=open deceive=open  audit honeytokens  refused
+E1  trade_toctou            99           0           99      0          99        0
+E2  sell_race              101           0          101      0         101        0
+E3  mail_nonatomic          43           0           43      0         249        0
+E4  transfer_nonatomic      43           0            0      0           0      146
+E5  auction_race           101           0          101      0         101        0
+E6  neg_amount             200           0          200      0         200        0
+E7  unchecked_add          200           0            0      0           0      200
+
+Closure inference vs ring camouflage (30 runs; bias = share of ring interactions kept inside the ring; history 20)
+
+honest  bias policy                     detected  recall collateral
+    12   0.8 singleton (cheater pool)       1.00    0.25       0.00
+    12   0.8 interaction>=5                 0.90    0.51       0.07
+    12   0.8 interaction>=3                 0.00    1.00       6.57
+    12   0.8 affinity>=0.15                 0.37    0.82       1.47
+    12   0.8 affinity>=0.25                 0.97    0.38       0.00
+    12   0.8 oracle (true ring)             0.00    1.00       0.00
+    12   0.5 singleton (cheater pool)       1.00    0.25       0.00
+    12   0.5 interaction>=5                 0.93    0.39       0.03
+    12   0.5 interaction>=3                 0.30    0.82       6.23
+    12   0.5 affinity>=0.15                 0.77    0.59       2.17
+    12   0.5 affinity>=0.25                 1.00    0.30       0.00
+    12   0.5 oracle (true ring)             0.00    1.00       0.00
+    12   0.3 singleton (cheater pool)       1.00    0.25       0.00
+    12   0.3 interaction>=5                 1.00    0.28       0.03
+    12   0.3 interaction>=3                 0.43    0.77       6.77
+    12   0.3 affinity>=0.15                 0.97    0.44       1.23
+    12   0.3 affinity>=0.25                 1.00    0.28       0.00
+    12   0.3 oracle (true ring)             0.00    1.00       0.00
+    48   0.8 singleton (cheater pool)       1.00    0.25       0.00
+    48   0.8 interaction>=5                 0.83    0.55       0.00
+    48   0.8 interaction>=3                 0.17    0.92       1.67
+    48   0.8 affinity>=0.15                 0.67    0.67       0.07
+    48   0.8 affinity>=0.25                 1.00    0.29       0.00
+    48   0.8 oracle (true ring)             0.00    1.00       0.00
+    48   0.5 singleton (cheater pool)       1.00    0.25       0.00
+    48   0.5 interaction>=5                 1.00    0.33       0.00
+    48   0.5 interaction>=3                 0.50    0.77       1.13
+    48   0.5 affinity>=0.15                 0.93    0.45       0.07
+    48   0.5 affinity>=0.25                 1.00    0.27       0.00
+    48   0.5 oracle (true ring)             0.00    1.00       0.00
+    48   0.3 singleton (cheater pool)       1.00    0.25       0.00
+    48   0.3 interaction>=5                 1.00    0.27       0.00
+    48   0.3 interaction>=3                 0.97    0.38       0.37
+    48   0.3 affinity>=0.15                 1.00    0.29       0.10
+    48   0.3 affinity>=0.25                 1.00    0.26       0.00
+    48   0.3 oracle (true ring)             0.00    1.00       0.00
+
+Baseline: per-table SQL constraints (oracle-flagged / 200 interleavings, flawed services)
+
+E1  trade_toctou        SQL   99   Sigma-gate    0
+E2  sell_race           SQL    0   Sigma-gate    0
+E3  mail_nonatomic      SQL   43   Sigma-gate    0
+E4  transfer_nonatomic  SQL   43   Sigma-gate    0
+E5  auction_race        SQL    0   Sigma-gate    0
+E6  neg_amount          SQL  200   Sigma-gate    0
+E7  unchecked_add       SQL    0   Sigma-gate    0
+E8  partial_rollback    SQL  102   Sigma-gate    0
+
+Sigma-valid abuse (limits of any state gate)
+
+L1  wash trading between alts      transactions  12  gate rejects 0  oracle 0
+L2  RMT gold funnel to a buyer     transactions  25  gate rejects 0  oracle 0
+L3  vendor-loop botting            transactions  41  gate rejects 0  oracle 0
+
+Shadow-double chat probe (200 conversations x 9 questions; mock backends exercise the pipeline only)
+
+config                   detected contra/conv  deflect cands/turn
+prompt-only                200/200        6.87    0.000       1.00
+prompt-only + gate           0/200        0.00    0.575       2.45
+grounded                   143/200        1.21    0.000       1.00
+grounded + gate              0/200        0.00    0.013       1.27

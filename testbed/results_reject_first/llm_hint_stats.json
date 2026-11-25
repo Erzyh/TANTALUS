@@ -1,0 +1,146 @@
+{
+ "gpt-6.1-terra|cheater pool": {
+  "auc": 0.945,
+  "p": 0.0001999600079984003,
+  "n": 30,
+  "lo90": 0.8794444444444445,
+  "up": 1.0,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6.1-terra|cheater pool, inferred closure": {
+  "auc": 0.49722222222222223,
+  "p": 0.5112977404519096,
+  "n": 30,
+  "lo90": 0.39,
+  "up": 0.6044444444444445,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6.1-terra|polyinstantiation": {
+  "auc": 0.54,
+  "p": 0.28574285142971406,
+  "n": 30,
+  "lo90": 0.4266666666666667,
+  "up": 0.65,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6.1-terra|export + migrate": {
+  "auc": 0.47333333333333333,
+  "p": 0.6960607878424315,
+  "n": 30,
+  "lo90": 0.36777777777777776,
+  "up": 0.5816666666666667,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6-astra|cheater pool": {
+  "auc": 0.9677777777777777,
+  "p": 0.0001999600079984003,
+  "n": 30,
+  "lo90": 0.9294444444444444,
+  "up": 0.9955555555555555,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6-astra|cheater pool, inferred closure": {
+  "auc": 0.5322222222222223,
+  "p": 0.34813037392521495,
+  "n": 30,
+  "lo90": 0.4122222222222222,
+  "up": 0.645,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6-astra|polyinstantiation": {
+  "auc": 0.5677777777777778,
+  "p": 0.1933613277344531,
+  "n": 30,
+  "lo90": 0.44722222222222224,
+  "up": 0.6788888888888889,
+  "equivalent": false,
+  "ref": 0
+ },
+ "gpt-6-astra|export + migrate": {
+  "auc": 0.5433333333333333,
+  "p": 0.2509498100379924,
+  "n": 30,
+  "lo90": 0.4255555555555556,
+  "up": 0.6533333333333333,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-sonnet-5-5|cheater pool": {
+  "auc": 0.94,
+  "p": 0.0001999600079984003,
+  "n": 30,
+  "lo90": 0.8738888888888889,
+  "up": 0.9933333333333333,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-sonnet-5-5|cheater pool, inferred closure": {
+  "auc": 0.43555555555555553,
+  "p": 0.8248350329934013,
+  "n": 30,
+  "lo90": 0.32555555555555554,
+  "up": 0.5461111111111111,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-sonnet-5-5|polyinstantiation": {
+  "auc": 0.6522222222222223,
+  "p": 0.016196760647870425,
+  "n": 30,
+  "lo90": 0.5433333333333333,
+  "up": 0.7555555555555555,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-sonnet-5-5|export + migrate": {
+  "auc": 0.4633333333333333,
+  "p": 0.7024595080983803,
+  "n": 30,
+  "lo90": 0.35388888888888886,
+  "up": 0.5761111111111111,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-opus-5-5|cheater pool": {
+  "auc": 0.9727777777777777,
+  "p": 0.0001999600079984003,
+  "n": 30,
+  "lo90": 0.9244444444444444,
+  "up": 1.0,
+  "equivalent": false,
+  "ref": 7
+ },
+ "claude-opus-5-5|cheater pool, inferred closure": {
+  "auc": 0.6072222222222222,
+  "p": 0.06958608278344332,
+  "n": 30,
+  "lo90": 0.4866666666666667,
+  "up": 0.7188888888888889,
+  "equivalent": false,
+  "ref": 11
+ },
+ "claude-opus-5-5|polyinstantiation": {
+  "auc": 0.5466666666666666,
+  "p": 0.2573485302939412,
+  "n": 30,
+  "lo90": 0.4361111111111111,
+  "up": 0.6605555555555556,
+  "equivalent": false,
+  "ref": 0
+ },
+ "claude-opus-5-5|export + migrate": {
+  "auc": 0.495,
+  "p": 0.5548890221955609,
+  "n": 30,
+  "lo90": 0.38333333333333336,
+  "up": 0.6066666666666667,
+  "equivalent": false,
+  "ref": 0
+ }
+}
