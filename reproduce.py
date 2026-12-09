@@ -35,6 +35,7 @@ def main(full: bool, paid: bool) -> None:
         step("machine-checked deceptive repair: existence, impossibility, locality (Lean 4)", [lean, "Repair.lean"], formal)
         step("machine-checked: services cannot depend on hidden identifiers (Lean 4)", [lean, "Services.lean"], formal)
         step("machine-checked soundness of the run-time checker (Lean 4)", [lean, "Checker.lean"], formal)
+        step("machine-checked schedule coupling (Lean 4)", [lean, "Coupling.lean"], formal)
     else:
         print("\n=== Lean 4 not found: skipping formal/*.lean (install with elan)", flush=True)
     step("conformance to the Lean model: randomized search", [PY, os.path.join("scripts", "conformance_run.py"), "stress", "--verified"], TB)
@@ -46,6 +47,8 @@ def main(full: bool, paid: bool) -> None:
         step("conformance to the Lean model: largest bound, shadow-only value", [PY, os.path.join("scripts", "conformance_run.py"), "mcfull", "--verified", "--seeded"], TB)
     step("testbed sweeps and real-transfer replay", [PY, os.path.join("scripts", "rerun_sweeps.py")], TB)
     step("paired incidents, racing probes, claw-back and spray", [PY, "-m", "aegis_testbed.equiv"], TB)
+    step("claw-back in long incidents", [PY, os.path.join("scripts", "clawback_long.py")], TB)
+    step("closing an incident on the size of C", [PY, os.path.join("scripts", "autoclose.py")], TB)
     step("exhaustive checks", [PY, os.path.join("scripts", "rerun_mc.py")] + (["full"] if full else []), TB)
     step("exhaustive checks, shadow-only value", [PY, os.path.join("scripts", "rerun_mc.py"), "seeded"], TB)
     step("real engine: Luanti prototype (Tables III-IV)", [PY, os.path.join("prototype", "run_prototype.py"),

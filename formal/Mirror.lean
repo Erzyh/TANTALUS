@@ -65,6 +65,8 @@
   * `Services.lean`: for a service language whose guards and replies read only
     the projection, the hypotheses of `realizable_observably` about the
     services are theorems, so nothing is assumed about them;
+  * `Coupling.lean`: schedule coupling.  Requests run in segments, and under
+    every schedule the router shows what one unmonitored server shows;
   * `Checker.lean`: the guards of the steps below as executable functions with
     soundness proofs.  The testbed logs every transition of the Python router
     and these functions decide whether it is a step of this model.
