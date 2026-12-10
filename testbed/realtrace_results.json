@@ -16,7 +16,7 @@
   "violations": 0,
   "checks": 4200,
   "outcome_divergences": 0,
-  "median_us_per_request": 33.980586550641426
+  "median_us_per_request": 35.552382584964
  },
  {
   "service_top": 0,
@@ -35,7 +35,7 @@
   "violations": 0,
   "checks": 4200,
   "outcome_divergences": 0,
-  "median_us_per_request": 27.950790924088555
+  "median_us_per_request": 29.21314565584015
  },
  {
   "service_top": 0,
@@ -54,7 +54,7 @@
   "violations": 0,
   "checks": 4200,
   "outcome_divergences": 0,
-  "median_us_per_request": 25.74550778221169
+  "median_us_per_request": 25.894619666056357
  },
  {
   "service_top": 100,
@@ -73,7 +73,7 @@
   "violations": 0,
   "checks": 2352,
   "outcome_divergences": 0,
-  "median_us_per_request": 36.340369466597075
+  "median_us_per_request": 38.80119365756027
  },
  {
   "service_top": 100,
@@ -92,7 +92,7 @@
   "violations": 0,
   "checks": 2352,
   "outcome_divergences": 0,
-  "median_us_per_request": 35.58569402733525
+  "median_us_per_request": 37.608645687507995
  },
  {
   "service_top": 100,
@@ -111,6 +111,6 @@
   "violations": 0,
   "checks": 2352,
   "outcome_divergences": 0,
-  "median_us_per_request": 35.40311959435302
+  "median_us_per_request": 37.35856641367656
  }
 ]

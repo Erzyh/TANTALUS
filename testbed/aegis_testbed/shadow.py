@@ -46,15 +46,21 @@ _COUNTERPART = {"mail_send": (1, 2), "trade_simple": (1, 2)}
 def scoped(world: World, scope: str, gen: Op, deceive: bool = False) -> Op:
     """Run ``gen`` with ``world.scope`` (and ``world.deceive``) set while it
     executes, not while it is suspended."""
-    while True:
-        world.scope, world.deceive = scope, deceive
-        try:
-            label = next(gen)
-        except StopIteration as stop:
-            return stop.value
-        finally:
-            world.scope, world.deceive = None, False
-        yield label
+    try:
+        while True:
+            world.scope, world.deceive = scope, deceive
+            before = world._nread
+            try:
+                label = next(gen)
+            except StopIteration as stop:
+                return stop.value
+            finally:
+                world.scope, world.deceive = None, False
+            if world._nread != before:
+                world.carried.add(scope)  # the request holds a value it read in a step that suspended
+            yield label
+    finally:
+        world.carried.discard(scope)
 
 
 class CrossWorldConflict(Exception):
@@ -208,6 +214,7 @@ class ShadowRouter:
         self._twins: dict[str, list | None] = {}  # rid -> ops the twin committed in the current step
         self._twin_committed: set[str] = set()  # rids whose R run committed in the current step
         self._inflight: set[str] = set()  # R requests that were in flight when S forked (no twin)
+        self._inflight_stale: set[str] = set()
         self._adopt_rid: str | None = None  # the request whose execution in S is being adopted
         self._twin_reply: dict[str, Any] = {}  # rid -> what its execution in S returned
         self._dual: set[str] = set()  # S requests that also committed in R
@@ -393,7 +400,7 @@ class ShadowRouter:
         if self.S is None or scope not in self._callers:
             return
         caller, method, args = self._callers[scope]
-        if scope in self._inflight and scope not in self._prefork and scope not in self._validated \
+        if scope in self._inflight_stale and scope not in self._prefork and scope not in self._validated \
                 and self.R._calls is not None:
             # in flight when S forked: it has no twin, and what it read it read before the fork.
             # The transaction it computed is what one server would commit, so S applies it as it
@@ -638,6 +645,10 @@ class ShadowRouter:
         else:
             self._window = {rid: [] for rid in self._active}
         self._inflight = set(self._active) if self.twin else set()
+        # those among them that hold a value read before the fork: the transaction such a request
+        # computes is applied to S as it stands.  The others read only in the step that commits,
+        # so their execution in S at that step is their run in S.
+        self._inflight_stale = {rid for rid in self._inflight if rid in self.R.carried}
         self.S = self.R.fork()
         self.econ_S = self.economy(self.S, self.flaws)
         if getattr(self.econ_R, "share_aggregates", False):

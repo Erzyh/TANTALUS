@@ -20,6 +20,7 @@ Shared-State Systems*.
 | `testbed/aegis_testbed/levers.py`, `realtrace.py` | collateral at scale, mail delay, concurrent and long incidents, periodic closure of incidents (`stream_sweep`), and the router replaying real `tgbl-coin` transfers under the write-closure rule |
 | `testbed/aegis_testbed/equiv.py` | paired incidents against the unmonitored server, racing probes, the claw-back baseline and the attacker that spreads shadow value (`equiv_results.json`) |
 | `testbed/scripts/clawback_long.py`, `autoclose.py` | claw-back against TANTALUS at 80 and 160 post-flag actions (`equiv_results.json`, key `clawback_long`), and the rule that closes an incident when C reaches a size (`autoclose_results.json`) |
+| `testbed/scripts/wide_pairs.py` | the paired comparison with the unmonitored server on seeds 200 to 1,199 of every cell, which the reported studies do not use (`wide_pairs.json`) |
 | `testbed/scripts/rerun_sweeps.py`, `rerun_mc.py` | every sweep that needs no paid API, and the exhaustive checks (`modelcheck_twin*.json`) |
 | `testbed/results_reject_first/` | result files of the earlier rule (gate rejection returned, validation by one execution at commit, write-closure migration), on which the language-model runs were made |
 | `testbed/aegis_testbed/statdist.py` | statistical distinguishers trained on the ring's observations (`statdist_results.json`) |

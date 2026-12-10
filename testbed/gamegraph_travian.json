@@ -25,7 +25,7 @@
     "router_violations": 0,
     "router_checks": 847,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 30.561161881931223
+    "router_median_us_per_request": 34.328148006453716
    },
    {
     "flagged": "random sender",
@@ -44,7 +44,7 @@
     "router_violations": 0,
     "router_checks": 840,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 26.96279924030462
+    "router_median_us_per_request": 30.926835995484623
    },
    {
     "flagged": "random sender",
@@ -63,7 +63,7 @@
     "router_violations": 0,
     "router_checks": 840,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 20.04582517348559
+    "router_median_us_per_request": 23.3430874127085
    }
   ]
  },
@@ -93,7 +93,7 @@
     "router_violations": 0,
     "router_checks": 840,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 30.286904550957335
+    "router_median_us_per_request": 34.407716834814366
    },
    {
     "flagged": "random sender",
@@ -112,7 +112,7 @@
     "router_violations": 0,
     "router_checks": 840,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 24.488948871286794
+    "router_median_us_per_request": 28.418456730437157
    },
    {
     "flagged": "random sender",
@@ -131,7 +131,7 @@
     "router_violations": 0,
     "router_checks": 840,
     "router_outcome_divergences": 0,
-    "router_median_us_per_request": 16.6852801455614
+    "router_median_us_per_request": 19.74423309566326
    }
   ]
  }

@@ -9,7 +9,7 @@
    "flagged": 1.0,
    "collateral_frac": 0.005989583333333333,
    "lost": 0.00026041666666666666,
-   "us_per_request": 170.76719281679328,
+   "us_per_request": 163.55808644939046,
    "audits": 0
   },
   {
@@ -21,7 +21,7 @@
    "flagged": 1.0,
    "collateral_frac": 0.011979166666666666,
    "lost": 0.00026041666666666666,
-   "us_per_request": 211.0979360238994,
+   "us_per_request": 199.32704803654096,
    "audits": 0
   },
   {
@@ -33,7 +33,7 @@
    "flagged": 0.9875,
    "collateral_frac": 0.017708333333333333,
    "lost": 0.0003541666666666667,
-   "us_per_request": 270.4441050151267,
+   "us_per_request": 263.2454574385409,
    "audits": 0
   },
   {
@@ -45,7 +45,7 @@
    "flagged": 1.0,
    "collateral_frac": 0.06796875,
    "lost": 0.0014756944444444444,
-   "us_per_request": 368.62932901612794,
+   "us_per_request": 346.9917717982445,
    "audits": 0
   }
  ],
@@ -57,9 +57,9 @@
    "ring_detection": 0.0,
    "some_coalition_detects": 0.0,
    "flagged": 1.0,
-   "collateral_frac": 0.001171875,
+   "collateral_frac": 0.0011067708333333333,
    "lost": 2.604166666666667e-05,
-   "us_per_request": 460.94859172046637,
+   "us_per_request": 427.95127357329045,
    "audits": 0
   },
   {
@@ -71,7 +71,7 @@
    "flagged": 1.0,
    "collateral_frac": 0.0021484375,
    "lost": 8.246527777777778e-05,
-   "us_per_request": 698.0578742443073,
+   "us_per_request": 654.0314811892421,
    "audits": 0
   },
   {
@@ -81,9 +81,9 @@
    "ring_detection": 0.0,
    "some_coalition_detects": 0.0,
    "flagged": 1.0,
-   "collateral_frac": 0.0060546875,
-   "lost": 0.00016666666666666666,
-   "us_per_request": 870.7377688397767,
+   "collateral_frac": 0.00625,
+   "lost": 0.00018229166666666667,
+   "us_per_request": 796.0238060964007,
    "audits": 0
   },
   {
@@ -95,7 +95,7 @@
    "flagged": 0.99375,
    "collateral_frac": 0.020703125,
    "lost": 0.00037760416666666666,
-   "us_per_request": 1131.4067132145517,
+   "us_per_request": 1055.2458416060283,
    "audits": 0
   }
  ],
@@ -109,7 +109,7 @@
    "harm": 0.00013020833333333333,
    "ring_recall": 0.4375,
    "exploit_paid": 1.0,
-   "seconds_per_incident": 0.7258257000008598
+   "seconds_per_incident": 0.6928055649999806
   },
   {
    "post": 20,
@@ -120,7 +120,7 @@
    "harm": 0.0004427083333333333,
    "ring_recall": 0.4125,
    "exploit_paid": 1.0,
-   "seconds_per_incident": 1.259077859998797
+   "seconds_per_incident": 1.1966128000000027
   },
   {
    "post": 40,
@@ -131,7 +131,7 @@
    "harm": 0.0005013020833333333,
    "ring_recall": 0.5375,
    "exploit_paid": 1.0,
-   "seconds_per_incident": 2.2885551100014707
+   "seconds_per_incident": 2.151024245000008
   },
   {
    "post": 80,
@@ -142,7 +142,7 @@
    "harm": 0.0010123697916666666,
    "ring_recall": 0.5125,
    "exploit_paid": 1.0,
-   "seconds_per_incident": 4.000398444998427
+   "seconds_per_incident": 3.7839370650001003
   }
  ]
 }

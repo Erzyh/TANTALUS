@@ -1,4 +1,5 @@
+=== conf_mcfull_seeded
 {'check': 'interleaved_prefix2', 'cases': 3187548, 'counterexample': None, 'conformance_failures': 0, 'first': None} {'shadow_steps': 1990344, 'transitions_logged': 8860436, 'invariant_checks': 18130100, 'requests': 9271584, 'both_steps': 6865648, 'outcomes_checked': 5779496, 'read_checks': 5723768, 'diverged_requests': 2524}
 {'check': 'sequential_depth4', 'cases': 3187590, 'counterexample': None, 'conformance_failures': 0, 'first': None} {'shadow_steps': 2024704, 'transitions_logged': 9173898, 'invariant_checks': 18425092, 'requests': 9253666, 'both_steps': 7143682, 'outcomes_checked': 5691020, 'read_checks': 5687980, 'diverged_requests': 3040}
 verified checker {'transitions': 18034334, 'accepted': 18034334, 'rejected': 0, 'malformed': 0, 'move': 5564, 'both': 14009330, 'shadow': 4019440, 'first_rejected': '[]'}
-totals {'shadow_steps': 4015048, 'transitions_logged': 18034334, 'invariant_checks': 36555192, 'requests': 18525250, 'both_steps': 14009330, 'outcomes_checked': 11470516, 'read_checks': 11411748, 'diverged_requests': 5564} seconds 6972
+totals {'shadow_steps': 4015048, 'transitions_logged': 18034334, 'invariant_checks': 36555192, 'requests': 18525250, 'both_steps': 14009330, 'outcomes_checked': 11470516, 'read_checks': 11411748, 'diverged_requests': 5564} seconds 8123

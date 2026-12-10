@@ -1,0 +1,64 @@
+{
+ "seeds": [
+  200,
+  1200
+ ],
+ "rows": [
+  {
+   "probes": false,
+   "honest": 12,
+   "bias": 0.8,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": false,
+   "honest": 12,
+   "bias": 0.3,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": false,
+   "honest": 48,
+   "bias": 0.8,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": false,
+   "honest": 48,
+   "bias": 0.3,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": true,
+   "honest": 12,
+   "bias": 0.8,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": true,
+   "honest": 12,
+   "bias": 0.3,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": true,
+   "honest": 48,
+   "bias": 0.8,
+   "pairs": 1000,
+   "differ": []
+  },
+  {
+   "probes": true,
+   "honest": 48,
+   "bias": 0.3,
+   "pairs": 1000,
+   "differ": []
+  }
+ ]
+}

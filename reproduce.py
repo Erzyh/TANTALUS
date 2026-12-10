@@ -49,6 +49,7 @@ def main(full: bool, paid: bool) -> None:
     step("paired incidents, racing probes, claw-back and spray", [PY, "-m", "aegis_testbed.equiv"], TB)
     step("claw-back in long incidents", [PY, os.path.join("scripts", "clawback_long.py")], TB)
     step("closing an incident on the size of C", [PY, os.path.join("scripts", "autoclose.py")], TB)
+    step("paired incidents on 1,000 further seeds per cell", [PY, os.path.join("scripts", "wide_pairs.py")], TB)
     step("exhaustive checks", [PY, os.path.join("scripts", "rerun_mc.py")] + (["full"] if full else []), TB)
     step("exhaustive checks, shadow-only value", [PY, os.path.join("scripts", "rerun_mc.py"), "seeded"], TB)
     step("real engine: Luanti prototype (Tables III-IV)", [PY, os.path.join("prototype", "run_prototype.py"),

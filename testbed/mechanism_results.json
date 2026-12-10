@@ -152,8 +152,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.8333333333333334,
-  "collateral_frac": 0.06944444444444445,
+  "collateral": 0.06666666666666667,
+  "collateral_frac": 0.005555555555555556,
   "divergences": 0.0,
   "audit": 0
  },
@@ -310,8 +310,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.8666666666666667,
-  "collateral_frac": 0.07222222222222223,
+  "collateral": 0.1,
+  "collateral_frac": 0.008333333333333333,
   "divergences": 0.0,
   "audit": 0
  },
@@ -468,8 +468,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 1.1666666666666667,
-  "collateral_frac": 0.09722222222222222,
+  "collateral": 0.5666666666666667,
+  "collateral_frac": 0.04722222222222222,
   "divergences": 0.0,
   "audit": 0
  },
@@ -626,8 +626,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 1.2333333333333334,
-  "collateral_frac": 0.10277777777777779,
+  "collateral": 0.6666666666666666,
+  "collateral_frac": 0.05555555555555555,
   "divergences": 0.0,
   "audit": 0
  },
@@ -729,8 +729,8 @@
   "channels": [
    "board"
   ],
-  "collateral": 0.6666666666666666,
-  "collateral_frac": 0.013888888888888888,
+  "collateral": 0.5333333333333333,
+  "collateral_frac": 0.011111111111111112,
   "divergences": 0.0,
   "audit": 0
  },
@@ -743,8 +743,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.9,
-  "collateral_frac": 0.01875,
+  "collateral": 0.7666666666666667,
+  "collateral_frac": 0.015972222222222224,
   "divergences": 0.0,
   "audit": 0
  },
@@ -757,8 +757,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.9,
-  "collateral_frac": 0.01875,
+  "collateral": 0.7666666666666667,
+  "collateral_frac": 0.015972222222222224,
   "divergences": 0.0,
   "audit": 0
  },
@@ -785,8 +785,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 2.0,
-  "collateral_frac": 0.041666666666666664,
+  "collateral": 0.8666666666666667,
+  "collateral_frac": 0.018055555555555557,
   "divergences": 0.0,
   "audit": 0
  },
@@ -889,8 +889,8 @@
   "channels": [
    "board"
   ],
-  "collateral": 0.7,
-  "collateral_frac": 0.014583333333333332,
+  "collateral": 0.5666666666666667,
+  "collateral_frac": 0.011805555555555555,
   "divergences": 0.0,
   "audit": 0
  },
@@ -903,8 +903,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.8,
-  "collateral_frac": 0.016666666666666666,
+  "collateral": 0.6666666666666666,
+  "collateral_frac": 0.013888888888888888,
   "divergences": 0.0,
   "audit": 0
  },
@@ -917,8 +917,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.8,
-  "collateral_frac": 0.016666666666666666,
+  "collateral": 0.6666666666666666,
+  "collateral_frac": 0.013888888888888888,
   "divergences": 0.0,
   "audit": 0
  },
@@ -945,8 +945,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 1.8666666666666667,
-  "collateral_frac": 0.03888888888888889,
+  "collateral": 0.7666666666666667,
+  "collateral_frac": 0.015972222222222224,
   "divergences": 0.0,
   "audit": 0
  },
@@ -1077,8 +1077,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.8333333333333334,
-  "collateral_frac": 0.017361111111111112,
+  "collateral": 0.8,
+  "collateral_frac": 0.016666666666666666,
   "divergences": 0.0,
   "audit": 0
  },
@@ -1105,8 +1105,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 1.4,
-  "collateral_frac": 0.029166666666666664,
+  "collateral": 0.8333333333333334,
+  "collateral_frac": 0.017361111111111112,
   "divergences": 0.0,
   "audit": 0
  },
@@ -1235,8 +1235,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 0.7666666666666667,
-  "collateral_frac": 0.015972222222222224,
+  "collateral": 0.7333333333333333,
+  "collateral_frac": 0.015277777777777777,
   "divergences": 0.0,
   "audit": 0
  },
@@ -1263,8 +1263,8 @@
   "end_detected": 0.0,
   "live_detected": 0.0,
   "channels": [],
-  "collateral": 1.3666666666666667,
-  "collateral_frac": 0.02847222222222222,
+  "collateral": 0.8,
+  "collateral_frac": 0.016666666666666666,
   "divergences": 0.0,
   "audit": 0
  }

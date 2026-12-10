@@ -109,6 +109,8 @@ class World:
         # instead of rejecting it (shadow-world deception; see deception.py).
         self.deceive = False
         self._seq = 0
+        self._nread = 0  # reads of the stores made through the accessors below
+        self.carried: set[str] = set()  # scopes that read in a step they did not finish in (see shadow.scoped)
         self._scope_seq: dict[str, int] = {}
         self._txn: list[tuple[tuple, Callable[[], None]]] | None = None
         self._gate: Gate | None = None
@@ -255,9 +257,19 @@ class World:
 
     # ------------------------------------------------------------------- reads
     def char(self, shard: str, cid: str) -> Char | None:
+        self._nread += 1
         return self.shards[shard].get(cid)
 
+    def listing(self, lid: str) -> Listing | None:
+        self._nread += 1
+        return self.auction.get(lid)
+
+    def mail_get(self, mid: str) -> Mail | None:
+        self._nread += 1
+        return self.mail.get(mid)
+
     def locate(self, cid: str) -> str | None:
+        self._nread += 1
         for shard, chars in self.shards.items():
             if cid in chars:
                 return shard

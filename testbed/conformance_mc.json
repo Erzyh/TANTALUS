@@ -49,7 +49,7 @@
   "repaired_states_audited": 14448,
   "diverged_requests": 9432
  },
- "seconds": 388,
+ "seconds": 365,
  "verified_checker": {
   "transitions": 769830,
   "accepted": 769830,

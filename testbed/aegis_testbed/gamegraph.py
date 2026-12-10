@@ -174,6 +174,8 @@ def main(which: str, n: int) -> None:
         out["rows"] = (study(g, pick_distinct(g, is_bot, rng), "labelled bot", service_top=(20, 100, 1000))
                        + study(g, pick_distinct(g, is_human, rng, n), "labelled human", service_top=(20, 100, 1000),
                                full=0))
+        # With no account exempt: every labelled bot, closure sizes only.
+        out["rows_no_exemption"] = study(g, pick_distinct(g, is_bot, rng), "labelled bot", service_top=(0,), full=0)
     path = os.path.join(os.path.dirname(__file__), "..", f"gamegraph_{which}.json")
     with open(path, "w") as f:
         json.dump(out, f, indent=1)

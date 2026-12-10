@@ -190,7 +190,7 @@ class Economy:
         return self._atomic(self._claim_txn, cid, mid)
 
     def _claim_txn(self, cid: str, mid: str) -> bool:
-        m = self.w.mail.get(mid)
+        m = self.w.mail_get(mid)
         if m is None or m.to != cid or m.due > self.w.now:
             raise EconomyError("no such mail")
         shard = self.locate(cid)
@@ -285,7 +285,7 @@ class Economy:
     def auction_buyout(self, lid: str, buyer: str) -> Op:
         w = self.w
         if "auction_race" in self.flaws:
-            l = w.auction.get(lid)
+            l = w.listing(lid)
             if l is None or l.state != "active" or l.seller == buyer:
                 return False
             shard = self.locate(buyer)
@@ -300,7 +300,7 @@ class Economy:
         return self._atomic(self._buyout_txn, lid, buyer)
 
     def _buyout_txn(self, lid: str, buyer: str) -> bool:
-        l = self.w.auction.get(lid)
+        l = self.w.listing(lid)
         if l is None or l.state != "active" or l.seller == buyer:
             raise EconomyError("listing not available")
         shard = self.locate(buyer)
@@ -318,7 +318,7 @@ class Economy:
     def auction_cancel(self, lid: str, cid: str) -> Op:
         w = self.w
         if "auction_race" in self.flaws:
-            l = w.auction.get(lid)
+            l = w.listing(lid)
             if l is None or l.state != "active" or l.seller != cid:
                 return False
             item = l.item
@@ -332,7 +332,7 @@ class Economy:
         return self._atomic(self._cancel_txn, lid, cid)
 
     def _cancel_txn(self, lid: str, cid: str) -> bool:
-        l = self.w.auction.get(lid)
+        l = self.w.listing(lid)
         if l is None or l.state != "active" or l.seller != cid:
             raise EconomyError("listing not cancellable")
         shard = self.locate(cid)

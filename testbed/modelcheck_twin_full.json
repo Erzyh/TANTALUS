@@ -2,22 +2,22 @@
  "sequential": {
   "sequences": 3187590,
   "counterexample": null,
-  "seconds": 4293.1
+  "seconds": 3805.8
  },
  "interleaved": {
   "sequences": 3187548,
   "counterexample": null,
-  "seconds": 2331.8
+  "seconds": 2225.8
  },
  "interleaved_flawed": {
   "sequences": 75852,
   "counterexample": null,
-  "seconds": 46.6
+  "seconds": 44.3
  },
  "triples_flawed": {
   "sequences": 74088,
   "counterexample": null,
-  "seconds": 40.2
+  "seconds": 38.0
  },
  "without_validation": {
   "sequences": 1161,

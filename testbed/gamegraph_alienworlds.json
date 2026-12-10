@@ -26,7 +26,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 35.26978173157254
+   "router_median_us_per_request": 38.68128402883167
   },
   {
    "flagged": "labelled bot",
@@ -45,7 +45,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 33.6185180562415
+   "router_median_us_per_request": 38.10295934173833
   },
   {
    "flagged": "labelled bot",
@@ -64,7 +64,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 38.2775955977929
+   "router_median_us_per_request": 43.63301815655163
   },
   {
    "flagged": "labelled bot",
@@ -83,7 +83,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 34.97730339449919
+   "router_median_us_per_request": 41.26267387642415
   },
   {
    "flagged": "labelled bot",
@@ -102,7 +102,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 33.81007632235861
+   "router_median_us_per_request": 39.71754245958799
   },
   {
    "flagged": "labelled bot",
@@ -121,7 +121,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 38.69879410731993
+   "router_median_us_per_request": 44.8810539258663
   },
   {
    "flagged": "labelled bot",
@@ -140,7 +140,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 46.024294189099564
+   "router_median_us_per_request": 51.9778291045903
   },
   {
    "flagged": "labelled bot",
@@ -159,7 +159,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 40.86086765534823
+   "router_median_us_per_request": 48.17428449936452
   },
   {
    "flagged": "labelled bot",
@@ -178,7 +178,7 @@
    "router_violations": 0,
    "router_checks": 840,
    "router_outcome_divergences": 0,
-   "router_median_us_per_request": 39.34938096088966
+   "router_median_us_per_request": 46.360731226964674
   },
   {
    "flagged": "labelled human",

@@ -6,7 +6,7 @@
   "runs": 30,
   "live_detected": 0.0,
   "some_coalition_detects": 0.0,
-  "collateral_frac": 0.06111111111111111,
+  "collateral_frac": 0.05833333333333333,
   "fake_success": 1.0,
   "commit_conflicts": 0.26666666666666666,
   "audits": 0
@@ -18,7 +18,7 @@
   "runs": 30,
   "live_detected": 1.0,
   "some_coalition_detects": 1.0,
-  "collateral_frac": 0.0638888888888889,
+  "collateral_frac": 0.06111111111111111,
   "fake_success": 1.0,
   "commit_conflicts": 0.26666666666666666,
   "audits": 0
@@ -150,9 +150,9 @@
   "runs": 30,
   "live_detected": 0.0,
   "some_coalition_detects": 0.0,
-  "collateral_frac": 0.010416666666666666,
+  "collateral_frac": 0.009722222222222222,
   "fake_success": 1.0,
-  "commit_conflicts": 0.43333333333333335,
+  "commit_conflicts": 0.4,
   "audits": 0
  },
  {
@@ -162,9 +162,9 @@
   "runs": 30,
   "live_detected": 1.0,
   "some_coalition_detects": 1.0,
-  "collateral_frac": 0.013888888888888888,
+  "collateral_frac": 0.013194444444444444,
   "fake_success": 1.0,
-  "commit_conflicts": 0.5,
+  "commit_conflicts": 0.4666666666666667,
   "audits": 0
  },
  {

@@ -162,8 +162,8 @@
   "live_detected": 0.0,
   "some_coalition_detects": 0.0,
   "ring_recall": 0.38333333333333336,
-  "collateral": 0.7333333333333333,
-  "collateral_frac": 0.06111111111111111,
+  "collateral": 0.7,
+  "collateral_frac": 0.05833333333333333,
   "fake_success": 1.0,
   "audits": 0
  },
@@ -330,8 +330,8 @@
   "live_detected": 0.0,
   "some_coalition_detects": 0.0,
   "ring_recall": 0.38333333333333336,
-  "collateral": 0.5,
-  "collateral_frac": 0.010416666666666666,
+  "collateral": 0.4666666666666667,
+  "collateral_frac": 0.009722222222222222,
   "fake_success": 1.0,
   "audits": 0
  }

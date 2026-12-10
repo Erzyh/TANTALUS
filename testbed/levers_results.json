@@ -5,7 +5,7 @@
    "honest": 48,
    "runs": 20,
    "some_coalition_detects": 0.0,
-   "collateral_frac": 0.019791666666666666,
+   "collateral_frac": 0.01875,
    "harm": 0.0007291666666666667,
    "ring_recall": 0.3875,
    "exploit_paid": 1.0
@@ -15,8 +15,8 @@
    "honest": 48,
    "runs": 20,
    "some_coalition_detects": 0.0,
-   "collateral_frac": 0.016666666666666666,
-   "harm": 0.0008333333333333334,
+   "collateral_frac": 0.015625,
+   "harm": 0.0005208333333333333,
    "ring_recall": 0.3375,
    "exploit_paid": 1.0
   },
@@ -75,7 +75,7 @@
    "honest": 3072,
    "runs": 20,
    "some_coalition_detects": 0.0,
-   "collateral_frac": 0.0003255208333333333,
+   "collateral_frac": 0.00030924479166666665,
    "harm": 1.1393229166666667e-05,
    "ring_recall": 0.4,
    "exploit_paid": 1.0
@@ -99,7 +99,7 @@
    "honest": 192,
    "runs": 20,
    "some_coalition_detects": 0.0,
-   "collateral_frac": 0.0046875,
+   "collateral_frac": 0.004427083333333333,
    "harm": 0.00026041666666666666,
    "ring_recall": 0.3375,
    "exploit_paid": 1.0
@@ -121,7 +121,7 @@
    "honest": 192,
    "runs": 20,
    "some_coalition_detects": 0.0,
-   "collateral_frac": 0.0020833333333333333,
+   "collateral_frac": 0.0015624999999999999,
    "harm": 5.208333333333334e-05,
    "ring_recall": 0.275,
    "exploit_paid": 1.0

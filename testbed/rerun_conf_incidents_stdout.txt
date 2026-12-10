@@ -1,5 +1,6 @@
+=== conf_incidents
 {'honest': 12, 'runs': 30, 'conformance_failures': 0, 'first': None}
 {'honest': 48, 'runs': 30, 'conformance_failures': 0, 'first': None}
 {'honest': 192, 'runs': 10, 'conformance_failures': 0, 'first': None}
-verified checker {'transitions': 23818, 'accepted': 23818, 'rejected': 0, 'malformed': 0, 'move': 10, 'real': 189, 'both': 23375, 'shadow': 244, 'first_rejected': '[]'}
-totals {'repairs_checked': 140, 'shadow_steps': 241, 'transitions_logged': 23818, 'invariant_checks': 49455, 'repaired_states_audited': 140, 'requests': 25827, 'both_steps': 23375, 'read_checks': 24567, 'id_renaming_checks': 207, 'executions_in_S_checked': 207, 'outcomes_checked': 23262, 'commits_in_R_outside_the_model': 70, 'executions_in_S_of_aborted_requests': 18, 'diverged_requests': 12} seconds 142
+verified checker {'transitions': 23818, 'accepted': 23818, 'rejected': 0, 'malformed': 0, 'move': 10, 'real': 1256, 'both': 22313, 'shadow': 239, 'first_rejected': '[]'}
+totals {'repairs_checked': 140, 'shadow_steps': 238, 'transitions_logged': 23818, 'invariant_checks': 49455, 'repaired_states_audited': 140, 'requests': 25827, 'both_steps': 22313, 'read_checks': 24575, 'id_renaming_checks': 1274, 'executions_in_S_checked': 1274, 'real_steps': 1067, 'outcomes_checked': 24336, 'commits_in_R_outside_the_model': 70, 'executions_in_S_of_aborted_requests': 18, 'diverged_requests': 10} seconds 146

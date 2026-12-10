@@ -1,0 +1,9 @@
+{'probes': False, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': []}
+{'probes': False, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': []}
+{'probes': False, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': []}
+{'probes': False, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': []}
+{'probes': True, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': []}
+{'probes': True, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': []}
+{'probes': True, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': []}
+{'probes': True, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': []}
+total pairs 8000 differing 0
