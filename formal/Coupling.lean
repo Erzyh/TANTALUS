@@ -14,11 +14,11 @@
   Two systems run the same schedule from the same state:
 
   * the null world: one unmonitored server (`nrun`), a function of the schedule;
-  * the router (`LRun`).  Lockstep execution (Def. 2): every segment runs on S
+  * the router (`LRun`).  Lockstep execution (Def. 3): every segment runs on S
     at the point where the schedule resumes it.  Its writes in S may be
     replaced by a deceptive repair, which has the same projection (`sim`).
     What the segment commits in R is ARBITRARY, subject to dual-world
-    comparison and migration (Def. 3): outside the contained accounts, H and G
+    comparison and migration (Def. 2): outside the contained accounts, H and G
     the two write sets agree, where the contained set may have grown in this
     step.  This one rule covers a commit in both worlds, a commit in S only
     with the migration of every owner of a written key, and a rerouted

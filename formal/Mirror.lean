@@ -260,8 +260,8 @@ theorem run_inv {exp : Bool} {M : Server Key Val Acct Req Out} {c c' : Config Ke
   | nil c => exact id
   | cons hs _ ih => exact fun hi => ih (step_inv hs hi)
 
-/-- **Mirror lemma.**  Under copy-on-write migration and commit-time
-validation, the invariant holds after every run from a fork, whatever the
+/-- **Mirror lemma.**  Under copy-on-write migration and dual-world
+comparison, the invariant holds after every run from a fork, whatever the
 flag-time closure, the schedule, and the writes of contained or suspended
 requests. -/
 theorem mirror {exp : Bool} {M : Server Key Val Acct Req Out} {s : Key → Val} {C : Acct → Prop}
