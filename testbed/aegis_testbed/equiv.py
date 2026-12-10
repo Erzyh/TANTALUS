@@ -68,6 +68,9 @@ def _pair(seed: int, canary: bool, **kw) -> dict:
         "flags": router.stats["flags"],
         "admitted": router.stats["admitted"],
         "rerouted": router.stats["commit_conflicts"],
+        "inflight": router.stats["inflight"],
+        "inflight_carried": router.stats["inflight_carried"],
+        "inflight_carried_diverged": router.stats["inflight_carried_diverged"],
         "collateral": r.collateral,
         # honest accounts in C at the end, and those among them whose state differs between the worlds
         "moved_differ": sum(1 for c in router.shadowed if c.startswith("h")

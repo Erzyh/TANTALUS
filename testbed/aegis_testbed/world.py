@@ -110,6 +110,9 @@ class World:
         self.deceive = False
         self._seq = 0
         self._nread = 0  # reads of the stores made through the accessors below
+        # with track_reads: the keys the running step has read, each with the value it had (reset by shadow.scoped)
+        self.track_reads = False
+        self._step_reads: list[tuple] = []
         self.carried: set[str] = set()  # scopes that read in a step they did not finish in (see shadow.scoped)
         self._scope_seq: dict[str, int] = {}
         self._txn: list[tuple[tuple, Callable[[], None]]] | None = None
@@ -256,20 +259,40 @@ class World:
         self._txn.append((op, undo))
 
     # ------------------------------------------------------------------- reads
+    def peek(self, key: tuple):
+        """The value a read recorded in ``_step_reads`` returns now, in a form that compares by
+        content (not counted as a read)."""
+        if key[0] == "locate":
+            return next((s for s, chars in self.shards.items() if key[1] in chars), None)
+        v = (self.shards[key[1]].get(key[2]) if key[0] == "char"
+             else self.auction.get(key[1]) if key[0] == "listing" else self.mail.get(key[1]))
+        if v is None:
+            return None
+        return tuple(sorted((k, tuple(sorted(x)) if isinstance(x, (set, frozenset)) else x)
+                            for k, x in vars(v).items()))
+
     def char(self, shard: str, cid: str) -> Char | None:
         self._nread += 1
+        if self.track_reads and not self._txn:  # before the step's own writes
+            self._step_reads.append((("char", shard, cid), self.peek(("char", shard, cid))))
         return self.shards[shard].get(cid)
 
     def listing(self, lid: str) -> Listing | None:
         self._nread += 1
+        if self.track_reads and not self._txn:  # before the step's own writes
+            self._step_reads.append((("listing", lid), self.peek(("listing", lid))))
         return self.auction.get(lid)
 
     def mail_get(self, mid: str) -> Mail | None:
         self._nread += 1
+        if self.track_reads and not self._txn:  # before the step's own writes
+            self._step_reads.append((("mail", mid), self.peek(("mail", mid))))
         return self.mail.get(mid)
 
     def locate(self, cid: str) -> str | None:
         self._nread += 1
+        if self.track_reads and not self._txn:  # before the step's own writes
+            self._step_reads.append((("locate", cid), self.peek(("locate", cid))))
         for shard, chars in self.shards.items():
             if cid in chars:
                 return shard

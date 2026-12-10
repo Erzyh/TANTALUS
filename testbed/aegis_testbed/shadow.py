@@ -50,6 +50,7 @@ def scoped(world: World, scope: str, gen: Op, deceive: bool = False) -> Op:
         while True:
             world.scope, world.deceive = scope, deceive
             before = world._nread
+            world._step_reads = []
             try:
                 label = next(gen)
             except StopIteration as stop:
@@ -406,6 +407,10 @@ class ShadowRouter:
             # The transaction it computed is what one server would commit, so S applies it as it
             # stands.  R commits it too if it writes the same; otherwise R rolls back silently,
             # and the caller and the owners of what S wrote move.
+            self.stats["inflight_carried"] += 1
+            if any(v != self.S.peek(k) for k, v in self.R._step_reads):
+                # the residual case: its last step read state on which the worlds differ
+                self.stats["inflight_carried_diverged"] += 1
             self._s_callers[scope] = caller
             self._s_req[scope] = (method, args)
             self._twins[scope] = None  # capture what S commits
@@ -649,6 +654,8 @@ class ShadowRouter:
         # computes is applied to S as it stands.  The others read only in the step that commits,
         # so their execution in S at that step is their run in S.
         self._inflight_stale = {rid for rid in self._inflight if rid in self.R.carried}
+        self.stats["inflight"] += len(self._inflight)
+        self.R.track_reads = bool(self._inflight_stale)
         self.S = self.R.fork()
         self.econ_S = self.economy(self.S, self.flaws)
         if getattr(self.econ_R, "share_aggregates", False):

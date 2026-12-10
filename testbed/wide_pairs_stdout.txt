@@ -1,9 +1,9 @@
-{'probes': False, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': []}
-{'probes': False, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': []}
-{'probes': False, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': []}
-{'probes': False, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': []}
-{'probes': True, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': []}
-{'probes': True, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': []}
-{'probes': True, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': []}
-{'probes': True, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': []}
-total pairs 8000 differing 0
+{'probes': False, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': [], 'inflight': 5641, 'inflight_carried': 467, 'inflight_carried_diverged': 0}
+{'probes': False, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': [], 'inflight': 5868, 'inflight_carried': 572, 'inflight_carried_diverged': 0}
+{'probes': False, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': [], 'inflight': 17102, 'inflight_carried': 1865, 'inflight_carried_diverged': 0}
+{'probes': False, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': [], 'inflight': 18128, 'inflight_carried': 2038, 'inflight_carried_diverged': 0}
+{'probes': True, 'honest': 12, 'bias': 0.8, 'pairs': 1000, 'differ': [], 'inflight': 7142, 'inflight_carried': 2271, 'inflight_carried_diverged': 86}
+{'probes': True, 'honest': 12, 'bias': 0.3, 'pairs': 1000, 'differ': [], 'inflight': 7186, 'inflight_carried': 2276, 'inflight_carried_diverged': 93}
+{'probes': True, 'honest': 48, 'bias': 0.8, 'pairs': 1000, 'differ': [], 'inflight': 20446, 'inflight_carried': 7299, 'inflight_carried_diverged': 27}
+{'probes': True, 'honest': 48, 'bias': 0.3, 'pairs': 1000, 'differ': [], 'inflight': 20403, 'inflight_carried': 7258, 'inflight_carried_diverged': 24}
+total pairs 8000 differing 0 in flight at the fork 101916 holding an earlier read 24046 of which the last step read diverged state 230
